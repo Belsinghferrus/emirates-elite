@@ -79,6 +79,24 @@
     "LanguageSwitcher": {
         "label": "Language"
     },
+    "Steps": {
+        "kicker": "How it works",
+        "title": "Three steps to anywhere.",
+        "items": [
+            {
+                "title": "Speak to our team",
+                "text": "Call, message or write. A coordinator replies within the hour."
+            },
+            {
+                "title": "Receive your plan",
+                "text": "A tailored proposal with clear pricing, usually the same day."
+            },
+            {
+                "title": "Travel at ease",
+                "text": "One point of contact from the first car to the final landing."
+            }
+        ]
+    },
     "Home": {
         "hero": {
             "eyebrow": "Private travel & lifestyle house, UAE",
@@ -86,25 +104,169 @@
             "line2": "of private travel,",
             "line3": "set in the Emirates.",
             "sub": "Chauffeurs, aviation, protection and access for executives, royal households, public figures and family offices.",
-            "cta2": "Explore services"
+            "cta2": "Explore services",
+            "meta": "Dubai · Abu Dhabi · Worldwide",
+            "scroll": "Scroll"
+        },
+        "intro": {
+            "kicker": "Emirates Elite",
+            "text": "Emirates Elite brings chauffeurs, private aviation, protection and lifestyle concierge under one roof. One call, one coordinator, and every detail of your journey handled with the discretion the region is known for.",
+            "cta": "Our story"
         },
         "services": {
-  "eyebrow": "What we do",
-  "title": "Our services",
-  "intro": "One team for every part of the journey, on the ground, in the air and at sea."
+            "eyebrow": "What we do",
+            "title": "Our services",
+            "intro": "One team for every part of the journey, on the ground, in the air and at sea."
+        },
+        "marquee": [
+            "Dubai",
+            "Abu Dhabi",
+            "Riyadh",
+            "Doha",
+            "London",
+            "Paris",
+            "Geneva",
+            "Monaco",
+            "Maldives"
+        ],
+        "why": {
+            "kicker": "Why us",
+            "title": "Why Emirates Elite?",
+            "intro": "Trusted by people whose time, privacy and safety cannot be left to chance.",
+            "items": [
+                {
+                    "title": "Discretion by design",
+                    "text": "Your name, plans and guests are shared only with the people who need them, under signed confidentiality."
+                },
+                {
+                    "title": "Always on",
+                    "text": "A real person answers day or night, in Arabic, English or French."
+                },
+                {
+                    "title": "An in-house team",
+                    "text": "Coordinators, chauffeurs and protection officers who work for us, not an app."
+                },
+                {
+                    "title": "Made to measure",
+                    "text": "Every itinerary is built around you. Nothing is a package."
+                },
+                {
+                    "title": "Gulf roots, global reach",
+                    "text": "Based in the Emirates, with trusted partners across Europe, Asia and the Americas."
+                }
+            ]
+        },
+        "lifestyle": {
+            "kicker": "Beyond the journey",
+            "title": "A lifestyle concierge for the everyday and the extraordinary.",
+            "text": "A personal lifestyle manager on WhatsApp at any hour, for the table, the access and the request that fits no category.",
+            "cta": "Discover concierge",
+            "items": [
+                {
+                    "title": "Dining & nightlife",
+                    "text": "The table everyone wants, tonight."
+                },
+                {
+                    "title": "Exclusive access",
+                    "text": "Private viewings, sold-out shows, front rows."
+                },
+                {
+                    "title": "Private events",
+                    "text": "Dinners, launches and celebrations, fully produced."
+                },
+                {
+                    "title": "Residences",
+                    "text": "Villas, yachts and homes, rented or found."
+                },
+                {
+                    "title": "Art & collecting",
+                    "text": "Advisers, fairs and private sales."
+                },
+                {
+                    "title": "Weddings",
+                    "text": "Every guest, car and moment, arranged."
+                }
+            ]
+        },
+        "experience": {
+            "kicker": "Experience",
+            "title": "Moments we arrange every week.",
+            "text": "From first light on the runway to the last light over the dunes.",
+            "items": [
+                "Dawn departure from a private terminal",
+                "The coastline at golden hour",
+                "A quiet transfer across the city",
+                "Sunset on the water",
+                "Dinner among the dunes"
+            ]
+        },
+        "quotes": {
+            "eyebrow": "Our standard",
+            "by": "The Emirates Elite standard",
+            "items": [
+                "Discretion is not a service we add. It is the way we work.",
+                "The best journey is the one you never have to think about.",
+                "Every detail settled before you ask.",
+                "Arrive composed, wherever the day takes you."
+            ]
+        },
+        "membership": {
+  "kicker": "Membership",
+  "title": "From the everyday to the extraordinary, one trusted team.",
+  "cta": "Explore membership",
+  "tileCta": "Discover",
+  "private": {
+    "title": "Private",
+    "text": "For individuals and families who want one trusted team for travel, protection and lifestyle.",
+    "points": ["A dedicated lifestyle manager", "Priority on vehicles and aircraft", "Preferred rates at partner hotels", "Requests by WhatsApp, day or night"]
+  },
+  "corporate": {
+    "title": "Corporate",
+    "text": "For companies, family offices and government delegations.",
+    "points": ["Account manager and travel desk", "Consolidated monthly invoicing", "Duty-of-care reporting", "Event and delegation logistics"]
+  }
 },
-"marquee": ["Dubai", "Abu Dhabi", "Riyadh", "Doha", "London", "Paris", "Geneva", "Monaco", "Maldives"],
-"quotes": {
-  "eyebrow": "Our standard",
-  "by": "The Emirates Elite standard",
-  "items": [
-    "Discretion is not a service we add. It is the way we work.",
-    "The best journey is the one you never have to think about.",
-    "Every detail settled before you ask.",
-    "Arrive composed, wherever the day takes you."
-  ]
-}
+"journal": { "kicker": "Journal", "title": "Stories and guides", "viewAll": "View all" },
+"closing": { "title": "The standard of private travel, set in the Emirates." }
     },
+
+    "ContactBlock": {
+  "kicker": "Speak to our team",
+  "title": "Tell us where you need to be.",
+  "promise": "Ask a question or request a quote, without obligation. A member of our team replies within one hour, day or night.",
+  "phone": "Phone",
+  "email": "Email",
+  "hours": "Availability",
+  "hoursValue": "24 hours, 7 days",
+  "whatsapp": "Message us on WhatsApp",
+  "sample": "Sample contact details, to be replaced before launch."
+},
+"Form": {
+  "service": "Service",
+  "servicePlaceholder": "Select a service",
+  "name": "Full name",
+  "phone": "Phone",
+  "email": "Email",
+  "location": "City or location of service",
+  "message": "How can we help?",
+  "submit": "Send request",
+  "sending": "Sending…",
+  "privacy": "By sending this form you agree to our privacy policy.",
+  "successTitle": "Thank you.",
+  "successText": "A member of our team will be in touch within the hour.",
+  "again": "Send another request",
+  "extra": { "membership": "Membership", "careers": "Careers", "other": "Other" },
+  "errors": {
+    "required": "Please fill in this field.",
+    "email": "Please enter a valid email address.",
+    "phone": "Please enter a valid phone number, e.g. +971 50 123 4567.",
+    "failed": "Something went wrong. Please try again or message us on WhatsApp."
+  }
+},
+"Journal": {
+  "categories": { "stories": "Stories", "guides": "Guides", "news": "News" },
+  "sample": "Sample articles, to be replaced with the client’s own."
+},
     "Footer": {
         "tagline": "The standard of private travel, set in the Emirates.",
         "about": "About",

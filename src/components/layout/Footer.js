@@ -4,13 +4,15 @@ import Logo from "@/components/ui/Logo";
 import LanguageSwitcher from "./LanguageSwitcher";
 import { SERVICE_GROUPS, serviceHref } from "@/content/services";
 import { ArrowIcon } from "@/components/ui/Icons";
+import { SITE } from "@/content/site";
+
 
 export default async function Footer() {
   const t = await getTranslations("Footer");
   const nav = await getTranslations("Nav");
   const ts = await getTranslations("Services");
   const year = process.env.BUILD_YEAR;
-  
+
   const linkCls = "inline-flex min-h-9 items-center text-paper/65 transition-colors hover:text-paper";
 
   return (
@@ -57,11 +59,12 @@ export default async function Footer() {
         <div className="col-span-2 md:col-span-2 lg:col-span-2">
           <p className="kicker mb-5 text-muted-dark">{t("contact")}</p>
           <ul className="space-y-1">
-            <li><a href="tel:+97145550100" className={linkCls} dir="ltr">+971 4 555 0100</a></li>
-            <li><a href="mailto:concierge@emirateselite.ae" className={linkCls}>concierge@emirateselite.ae</a></li>
-            <li><a href="https://wa.me/97145550100" className={linkCls} rel="noopener">WhatsApp</a></li>
-            <li><a href="https://www.instagram.com/" className={linkCls} rel="noopener">Instagram</a></li>
-            <li><a href="https://www.linkedin.com/" className={linkCls} rel="noopener">LinkedIn</a></li>
+          <li><a href={SITE.phone.href} className={linkCls} dir="ltr">{SITE.phone.display}</a></li>
+<li><a href={`mailto:${SITE.email}`} className={linkCls}>{SITE.email}</a></li>
+<li><a href={SITE.whatsapp} className={linkCls} rel="noopener">WhatsApp</a></li>
+<li><a href={SITE.social.instagram} className={linkCls} rel="noopener">Instagram</a></li>
+<li><a href={SITE.social.linkedin} className={linkCls} rel="noopener">LinkedIn</a></li>
+
           </ul>
           <p className="mt-4 text-xs text-paper/35">{t("sample")}</p>
         </div>
