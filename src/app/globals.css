@@ -1,26 +1,193 @@
 @import "tailwindcss";
 
+@theme {
+  --color-ink: #0a0a0a;
+  --color-ink-soft: #161616;
+  --color-paper: #ffffff;
+  --color-mist: #f5f5f3;
+  --color-stone: #e7e7e4;
+  --color-line: #d9d9d6;
+  --color-muted: #6b6b68;
+  --color-muted-dark: #9a9a96;
+
+  --breakpoint-3xl: 120rem;
+
+  --font-display: var(--font-cormorant), Georgia, serif;
+  --font-sans: var(--font-jost), system-ui, sans-serif;
+
+  /* Restrained, fluid: 360px to 1920px */
+  --text-hero: clamp(2.25rem, 1.55rem + 3vw, 4.75rem);     /* 36 → 76px */
+  --text-hero--line-height: 1.04;
+  --text-display: clamp(1.875rem, 1.5rem + 1.6vw, 3.25rem); /* 30 → 52px */
+  --text-display--line-height: 1.08;
+  --text-title: clamp(1.25rem, 1.1rem + 0.6vw, 1.75rem);    /* 20 → 28px */
+  --text-title--line-height: 1.2;
+  --text-lead: clamp(1rem, 0.96rem + 0.22vw, 1.1875rem);    /* 16 → 19px */
+  --text-lead--line-height: 1.65;
+  --text-eyebrow: clamp(1.0625rem, 0.98rem + 0.35vw, 1.375rem);
+  --text-eyebrow--line-height: 1.3;
+
+  --ease-lux: cubic-bezier(0.2, 0.7, 0.1, 1);
+}
+
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --gutter: clamp(1.25rem, 4.5vw, 6rem);
+  --band-y: clamp(4.5rem, 2.5rem + 8vw, 12rem);
+  --gap: clamp(1rem, 0.6rem + 1.6vw, 2.5rem);
+  --header-h: 4.25rem;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
+@media (min-width: 64rem) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --header-h: 5.25rem;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+html[lang="ar"] {
+  --font-display: var(--font-naskh), var(--font-cormorant), serif;
+  --font-sans: var(--font-plex-ar), var(--font-jost), system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -webkit-text-size-adjust: 100%;
+    scroll-padding-top: var(--header-h);
+  }
+  body {
+    font-size: clamp(1rem, 0.97rem + 0.12vw, 1.0625rem);
+    line-height: 1.7;
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    letter-spacing: -0.005em;
+    text-wrap: balance;
+  }
+  html[lang="ar"] h1,
+  html[lang="ar"] h2,
+  html[lang="ar"] h3 {
+    letter-spacing: 0;
+    line-height: 1.35; /* Arabic needs more room for its letter shapes */
+  }
+
+
+  *,
+  *::before,
+  *::after {
+    min-width: 0;
+  }
+  img,
+  video,
+  svg {
+    max-width: 100%;
+  }
+  ::selection {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+  }
+  :focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+  }
+  a,
+  button {
+    touch-action: manipulation;
+  }
+  html[lang="ar"] em,
+  html[lang="ar"] .italic,
+  html[lang="ar"] .eyebrow {
+    font-style: normal;
+  }
+}
+
+@layer components {
+    /* Small spaced capitals, like the logo's "GLOBAL TRAVEL AND MOBILITY" */
+    .kicker {
+      font-family: var(--font-sans);
+      font-size: 0.75rem;
+      font-weight: 400;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+    }
+    html[lang="ar"] .kicker {
+      letter-spacing: 0;
+      font-size: 0.875rem;
+    }
+    .measure-title { max-width: 18ch; }
+  .px-gutter {
+    padding-left: max(var(--gutter), env(safe-area-inset-left));
+    padding-right: max(var(--gutter), env(safe-area-inset-right));
+  }
+  .py-band {
+    padding-top: var(--band-y);
+    padding-bottom: var(--band-y);
+  }
+  .band {
+    width: 100%;
+    padding-top: var(--band-y);
+    padding-bottom: var(--band-y);
+    padding-left: max(var(--gutter), env(safe-area-inset-left));
+    padding-right: max(var(--gutter), env(safe-area-inset-right));
+  }
+  .grid-site {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--gap);
+  }
+  .gap-site {
+    gap: var(--gap);
+  }
+  .measure {
+    max-width: 62ch;
+  }
+  .eyebrow {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: var(--text-eyebrow);
+    line-height: 1.2;
+  }
+}
+
+@media (min-width: 48rem) {
+  .grid-site {
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 64rem) {
+  .grid-site {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Marquee loop (reverses for RTL) */
+.marquee { animation: marquee 48s linear infinite; }
+.marquee:hover { animation-play-state: paused; }
+@keyframes marquee { to { transform: translateX(-50%); } }
+[dir="rtl"] .marquee { animation-name: marquee-rtl; }
+@keyframes marquee-rtl { to { transform: translateX(50%); } }
+
+/* Hero scroll cue */
+.scroll-cue::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--color-paper);
+  animation: cue 2.4s var(--ease-lux) infinite;
+}
+@keyframes cue {
+  from { transform: translateY(-100%); }
+  to { transform: translateY(100%); }
 }

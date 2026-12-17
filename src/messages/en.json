@@ -1,0 +1,123 @@
+{
+    "Metadata": {
+        "brand": "Emirates Elite",
+        "title": "Emirates Elite | Global Travel and Mobility",
+        "description": "Chauffeurs, private aviation, close protection, yachts and lifestyle concierge for executives, royal households, public figures and family offices."
+    },
+    "Nav": {
+        "transportation": "Transportation",
+        "security": "Security",
+        "travel": "Travel",
+        "lifestyle": "Lifestyle",
+        "membership": "Membership",
+        "locations": "Locations",
+        "about": "About",
+        "ourStory": "Our story",
+        "journal": "Journal",
+        "contact": "Contact",
+        "requestCall": "Request a call",
+        "menu": "Menu",
+        "close": "Close",
+        "intro": {
+            "transportation": "On the road and in the air, arranged around your schedule.",
+            "security": "Protection that is present, prepared and quiet.",
+            "travel": "Every connection handled, from curb to cabin to quay.",
+            "lifestyle": "Occasions, access and the requests that fit no category.",
+            "about": "A private travel house rooted in the Emirates."
+        }
+    },
+    "Services": {
+        "chauffeur-service": {
+            "name": "Chauffeur service",
+            "short": "Discreet chauffeurs and a fleet chosen for the occasion."
+        },
+        "private-jet": {
+            "name": "Private jet charter",
+            "short": "Light jets to long-range aircraft, arranged in hours."
+        },
+        "helicopter": {
+            "name": "Helicopter charter",
+            "short": "Skip the traffic between city, coast and desert."
+        },
+        "close-protection": {
+            "name": "Close protection",
+            "short": "Trained protection officers, quietly present."
+        },
+        "security-driver": {
+            "name": "Security driver",
+            "short": "Chauffeurs trained in evasive and defensive driving."
+        },
+        "vip-airport": {
+            "name": "VIP airport & fast track",
+            "short": "Meet and assist from curb to cabin."
+        },
+        "yacht": {
+            "name": "Yacht travel management",
+            "short": "Charter, crew travel and on-shore logistics."
+        },
+        "business-travel": {
+            "name": "Business travel management",
+            "short": "Executive itineraries, handled end to end."
+        },
+        "events": {
+            "name": "Events & occasions",
+            "short": "Transport and hospitality for every guest."
+        },
+        "lifestyle-concierge": {
+            "name": "Lifestyle concierge",
+            "short": "Tables, access and the impossible, on request."
+        }
+    },
+    "Common": {
+        "tagline": "Global travel and mobility",
+        "learnMore": "Learn more",
+        "viewAll": "View all",
+        "previous": "Previous",
+        "next": "Next",
+        "sample": "Sample content"
+    },
+    "LanguageSwitcher": {
+        "label": "Language"
+    },
+    "Home": {
+        "hero": {
+            "eyebrow": "Private travel & lifestyle house, UAE",
+            "line1": "The standard",
+            "line2": "of private travel,",
+            "line3": "set in the Emirates.",
+            "sub": "Chauffeurs, aviation, protection and access for executives, royal households, public figures and family offices.",
+            "cta2": "Explore services"
+        },
+        "services": {
+  "eyebrow": "What we do",
+  "title": "Our services",
+  "intro": "One team for every part of the journey, on the ground, in the air and at sea."
+},
+"marquee": ["Dubai", "Abu Dhabi", "Riyadh", "Doha", "London", "Paris", "Geneva", "Monaco", "Maldives"],
+"quotes": {
+  "eyebrow": "Our standard",
+  "by": "The Emirates Elite standard",
+  "items": [
+    "Discretion is not a service we add. It is the way we work.",
+    "The best journey is the one you never have to think about.",
+    "Every detail settled before you ask.",
+    "Arrive composed, wherever the day takes you."
+  ]
+}
+    },
+    "Footer": {
+        "tagline": "The standard of private travel, set in the Emirates.",
+        "about": "About",
+        "contact": "Contact",
+        "careers": "Careers",
+        "privacy": "Privacy policy",
+        "terms": "Terms & conditions",
+        "sample": "Sample contact details",
+        "rights": "© {year} Emirates Elite. All rights reserved."
+    },
+    "NotFound": {
+        "title": "This page has moved on.",
+        "text": "The page you were looking for doesn’t exist or is no longer available.",
+        "back": "Back to home"
+    }
+}
