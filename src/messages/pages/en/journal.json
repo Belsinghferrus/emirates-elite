@@ -1,0 +1,26 @@
+{
+    "JournalPage": {
+      "meta": {
+        "title": "Journal",
+        "description": "Stories and guides from Emirates Elite: private travel, the season’s great occasions and the craft behind a seamless journey."
+      },
+      "hero": { "kicker": "Journal", "title": "Stories from the road, the runway and the water." },
+      "featured": "Latest",
+      "readMore": "Read the story",
+      "all": "All",
+      "filter": "Filter articles",
+      "minutes": "{count} min read",
+      "back": "All articles",
+      "readNext": "Read next",
+      "fallback": "This article has not been translated yet. You are reading the English version.",
+      "share": {
+        "label": "Share",
+        "copy": "Copy link",
+        "copied": "Link copied",
+        "whatsapp": "WhatsApp",
+        "linkedin": "LinkedIn",
+        "email": "Email"
+      },
+      "closing": "Every journey has a story. Let us plan yours."
+    }
+  }

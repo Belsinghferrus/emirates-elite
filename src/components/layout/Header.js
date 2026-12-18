@@ -10,6 +10,7 @@ import { ChevronIcon } from "@/components/ui/Icons";
 import LanguageSwitcher from "./LanguageSwitcher";
 import MegaMenu from "./MegaMenu";
 import MobileMenu from "./MobileMenu";
+import {  FEATURES } from "@/content/site";
 
 export default function Header() {
   const t = useTranslations("Nav");
@@ -41,7 +42,7 @@ export default function Header() {
       items: [
         { href: "/our-story", label: t("ourStory") },
         { href: "/locations", label: t("locations") },
-        { href: "/journal", label: t("journal") },
+        ...(FEATURES.journal ? [{ href: "/journal", label: t("journal") }] : []),
       ],
     },
   ];

@@ -15,6 +15,7 @@ import Steps from "@/components/sections/shared/Steps";
 import ContactBlock from "@/components/sections/shared/ContactBlock";
 import ClosingBanner from "@/components/sections/shared/ClosingBanner";
 import Button from "@/components/ui/Button";
+import { FEATURES } from "@/content/site";
 
 export default async function HomePage({ params }) {
   const { locale } = await params;
@@ -83,7 +84,7 @@ export default async function HomePage({ params }) {
 
       <Membership />
 
-      <Journal />
+      {FEATURES.journal && <Journal />}
 
       <ContactBlock />
 

@@ -1,0 +1,26 @@
+{
+    "JournalPage": {
+      "meta": {
+        "title": "Journal",
+        "description": "Récits et guides d’Emirates Elite : le voyage privé, les grands rendez-vous de la saison et l’art d’un voyage sans accroc."
+      },
+      "hero": { "kicker": "Journal", "title": "Récits de la route, de la piste et de la mer." },
+      "featured": "À la une",
+      "readMore": "Lire le récit",
+      "all": "Tous",
+      "filter": "Filtrer les articles",
+      "minutes": "{count} min de lecture",
+      "back": "Tous les articles",
+      "readNext": "À lire ensuite",
+      "fallback": "Cet article n’a pas encore été traduit. Vous lisez la version anglaise.",
+      "share": {
+        "label": "Partager",
+        "copy": "Copier le lien",
+        "copied": "Lien copié",
+        "whatsapp": "WhatsApp",
+        "linkedin": "LinkedIn",
+        "email": "E-mail"
+      },
+      "closing": "Chaque voyage a son histoire. Écrivons la vôtre."
+    }
+  }
