@@ -1,60 +1,57 @@
-const ph = (label) => ({ src: null, alt: "", label });
+// Each slot points to /images/<path>.webp (made by `npm run images` from images-src/<path>.jpg).
+// Add alt text per language once the final photo is chosen:
+//   alt: { en: "...", fr: "...", ar: "..." }
+// Optional focal point for cropping: position: "50% 30%"
+const img = (path, label, extra = {}) => ({ src: `/images/${path}.webp`, alt: "", label, ...extra });
 
 export const MEDIA = {
-  // 1. Hero: add `video` (mp4) for a moving hero; `src` is used as the poster or fallback
-  homeHero: { ...ph("Hero: saloon arriving, skyline at dusk"), video: null },
+  // Home
+  homeHero: { ...img("home/hero", "Hero: saloon arriving, skyline at dusk"), video: null },
+  why: img("home/why", "Chauffeur in suit, portrait"),
+  contact: img("home/contact", "Rear cabin, city lights"),
+  closing: img("home/closing", "Jet on runway at golden hour"),
 
-  // 3. Services showcase (one per service)
   services: {
-    "chauffeur-service": ph("Chauffeur opening a rear door"),
-    "private-jet": ph("Private jet on the apron"),
-    helicopter: ph("Helicopter over the coastline"),
-    "close-protection": ph("Protection officer, evening arrival"),
-    "security-driver": ph("Armoured SUV, night"),
-    "vip-airport": ph("Private terminal lounge"),
-    yacht: ph("Motor yacht at anchor"),
-    "business-travel": ph("Executive in rear seat with tablet"),
-    events: ph("Desert dinner setting"),
-    "lifestyle-concierge": ph("Private dining room"),
+    "chauffeur-service": img("services/chauffeur-service", "Chauffeur opening a rear door"),
+    "private-jet": img("services/private-jet", "Private jet on the apron"),
+    helicopter: img("services/helicopter", "Helicopter over the coastline"),
+    "close-protection": img("services/close-protection", "Protection officer, evening arrival"),
+    "security-driver": img("services/security-driver", "Armoured SUV, night"),
+    "vip-airport": img("services/vip-airport", "Private terminal lounge"),
+    yacht: img("services/yacht", "Motor yacht at anchor"),
+    "business-travel": img("services/business-travel", "Executive in rear seat with tablet"),
+    events: img("services/events", "Desert dinner setting"),
+    "lifestyle-concierge": img("services/lifestyle-concierge", "Private dining room"),
   },
 
-  // 5. Quotes floating images
-  quoteFloats: [ph("Jet on tarmac"), ph("Yacht"), ph("Car interior"), ph("Rooftop terrace")],
+  quoteFloats: [1, 2, 3, 4].map((n) => img(`quotes/${n}`, `Quote float ${n}`)),
+  lifestyle: ["dining", "access", "events", "residences", "art", "weddings"].map((k) =>
+    img(`lifestyle/${k}`, `Lifestyle: ${k}`)
+  ),
+  experience: [1, 2, 3, 4, 5].map((n) => img(`experience/${n}`, `Experience ${n}`)),
+  membership: {
+    private: img("membership/private", "Private membership"),
+    corporate: img("membership/corporate", "Corporate membership"),
+  },
 
-  // 6–13 (filled in 5B/5C)
-  why: ph("Chauffeur in suit, portrait"),
-  lifestyle: [ph("Dining"), ph("Access"), ph("Events"), ph("Residences"), ph("Art"), ph("Weddings")],
-  experience: [ph("Dawn departure"), ph("Coastline"), ph("City transfer"), ph("Sunset on the water"), ph("Dunes dinner")],
-  membership: { private: ph("Private membership"), corporate: ph("Corporate membership") },
-  contact: ph("Rear cabin, city lights"),
-  closing: ph("Jet on runway at golden hour"),
-
-
+  // Inner pages
+  membershipHero: img("membership/hero", "Membership: private lounge, portrait"),
   story: {
-    hero: ph("Story: wide cinematic, city at dusk from above"),
-    chapter: ph("Story: team briefing / coordinator at work"),
-    standards: ph("Story: chauffeur in training, full-bleed"),
+    hero: img("story/hero", "Story: city at dusk from above, wide"),
+    chapter: img("story/chapter", "Story: coordinator at work"),
+    standards: img("story/standards", "Story: chauffeur training, full-bleed"),
   },
-  membershipHero: ph("Membership: private lounge interior, portrait"),
-
-
-  locations: {
-    dubai: ph("Dubai: skyline at blue hour"),
-    "abu-dhabi": ph("Abu Dhabi: corniche at dusk"),
-    riyadh: ph("Riyadh: skyline at night"),
-    doha: ph("Doha: West Bay towers"),
-    london: ph("London: Mayfair street, evening"),
-    paris: ph("Paris: avenue at night"),
-    geneva: ph("Geneva: lakefront"),
-    monaco: ph("Monaco: harbour with yachts"),
-  },
+  locations: Object.fromEntries(
+    ["dubai", "abu-dhabi", "riyadh", "doha", "london", "paris", "geneva", "monaco"].map((id) => [
+      id,
+      img(`locations/${id}`, `City: ${id}`),
+    ])
+  ),
 };
 
-
-// Three gallery images per service. Add real ones under MEDIA.serviceGallery[slug] when available.
-export const serviceGallery = (slug) =>
-    MEDIA.serviceGallery?.[slug] ?? [
-      ph("Service detail: wide shot"),
-      ph("Service detail: close-up"),
-      ph("Service detail: interior"),
-    ];
+// Three gallery images per service: services/<slug>-1, -2, -3
+export const serviceGallery = (slug) => [
+  img(`services/${slug}-1`, `${slug}: wide`),
+  img(`services/${slug}-2`, `${slug}: detail`),
+  img(`services/${slug}-3`, `${slug}: interior`),
+];

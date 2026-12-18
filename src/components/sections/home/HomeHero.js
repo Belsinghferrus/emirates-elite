@@ -5,6 +5,7 @@ import { gsap, useGSAP } from "@/lib/gsap";
 import SplitLines from "@/components/motion/SplitLines";
 import Reveal from "@/components/motion/Reveal";
 import Media from "@/components/ui/Media";
+import { introDelay } from "@/lib/intro";
 
 export default function HomeHero({ eyebrow, lines = [], sub, actions, meta, scrollLabel, media = {} }) {
   const section = useRef(null);
@@ -16,7 +17,7 @@ export default function HomeHero({ eyebrow, lines = [], sub, actions, meta, scro
       const mm = gsap.matchMedia();
       mm.add("(prefers-reduced-motion: no-preference)", () => {
         // Settle-in on load
-        gsap.fromTo(visual.current, { scale: 1.12 }, { scale: 1, duration: 2.6, ease: "expo.out" });
+        gsap.fromTo(visual.current, { scale: 1.12 }, { scale: 1, duration: 2.6, ease: "expo.out", delay: introDelay()  });
 
         // Scroll away: content lifts and fades, image drifts down
         const st = { trigger: section.current, start: "top top", end: "bottom top", scrub: true };

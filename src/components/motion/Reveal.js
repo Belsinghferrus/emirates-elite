@@ -2,6 +2,7 @@
 
 import { useRef } from "react";
 import { gsap, useGSAP } from "@/lib/gsap";
+import { introDelay } from "@/lib/intro";
 
 /**
  * <Reveal>…</Reveal>                     fade and rise the block
@@ -30,7 +31,7 @@ export default function Reveal({
           y: window.innerWidth < 768 ? y * 0.6 : y, // shorter travel on phones
           autoAlpha: 0,
           duration,
-          delay,
+          delay: delay + introDelay(),
           stagger,
           scrollTrigger: { trigger: el, start, once: true },
         });

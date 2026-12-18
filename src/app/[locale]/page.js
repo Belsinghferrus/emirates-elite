@@ -16,83 +16,86 @@ import ContactBlock from "@/components/sections/shared/ContactBlock";
 import ClosingBanner from "@/components/sections/shared/ClosingBanner";
 import Button from "@/components/ui/Button";
 import { FEATURES } from "@/content/site";
+import Presence from "@/components/sections/home/Presence";
 
 export default async function HomePage({ params }) {
-  const { locale } = await params;
-  setRequestLocale(locale);
+    const { locale } = await params;
+    setRequestLocale(locale);
 
-  const t = await getTranslations("Home");
-  const nav = await getTranslations("Nav");
-  const common = await getTranslations("Common");
-  const tSteps = await getTranslations("Steps");
+    const t = await getTranslations("Home");
+    const nav = await getTranslations("Nav");
+    const common = await getTranslations("Common");
+    const tSteps = await getTranslations("Steps");
 
-  return (
-    <main>
-      <HomeHero
-        eyebrow={t("hero.eyebrow")}
-        lines={[t("hero.line1"), t("hero.line2"), t("hero.line3")]}
-        sub={t("hero.sub")}
-        meta={t("hero.meta")}
-        scrollLabel={t("hero.scroll")}
-        media={MEDIA.homeHero}
-        actions={
-          <>
-            <Button href="/contact">{nav("requestCall")}</Button>
-            <Button href="/#services" variant="outline">{t("hero.cta2")}</Button>
-          </>
-        }
-      />
+    return (
+        <main>
+            <HomeHero
+                eyebrow={t("hero.eyebrow")}
+                lines={[t("hero.line1"), t("hero.line2"), t("hero.line3")]}
+                sub={t("hero.sub")}
+                meta={t("hero.meta")}
+                scrollLabel={t("hero.scroll")}
+                media={MEDIA.homeHero}
+                actions={
+                    <>
+                        <Button href="/contact">{nav("requestCall")}</Button>
+                        <Button href="/#services" variant="outline">{t("hero.cta2")}</Button>
+                    </>
+                }
+            />
 
-      <Intro
-        kicker={t("intro.kicker")}
-        text={t("intro.text")}
-        cta={<Button href="/our-story" variant="outlineDark">{t("intro.cta")}</Button>}
-      />
+            <Intro
+                kicker={t("intro.kicker")}
+                text={t("intro.text")}
+                cta={<Button href="/our-story" variant="outlineDark">{t("intro.cta")}</Button>}
+            />
 
-      <Services />
+            <Services />
 
-      <Marquee items={t.raw("marquee")} />
+            <Marquee items={t.raw("marquee")} />
 
-      <Quotes
+            {/* <Quotes
         eyebrow={t("quotes.eyebrow")}
         by={t("quotes.by")}
         quotes={t.raw("quotes.items")}
         labels={{ prev: common("previous"), next: common("next") }}
         floats={MEDIA.quoteFloats}
-      />
+      /> */}
 
-      <Why />
+            <Presence />
 
-      <Lifestyle
-        kicker={t("lifestyle.kicker")}
-        title={t("lifestyle.title")}
-        text={t("lifestyle.text")}
-        items={t.raw("lifestyle.items")}
-        media={MEDIA.lifestyle}
-        cta={<Button href="/services/lifestyle-concierge" variant="outline">{t("lifestyle.cta")}</Button>}
-      />
+            <Why />
 
-      <Experience
-        kicker={t("experience.kicker")}
-        title={t("experience.title")}
-        text={t("experience.text")}
-        captions={t.raw("experience.items")}
-        media={MEDIA.experience}
-      />
+            <Lifestyle
+                kicker={t("lifestyle.kicker")}
+                title={t("lifestyle.title")}
+                text={t("lifestyle.text")}
+                items={t.raw("lifestyle.items")}
+                media={MEDIA.lifestyle}
+                cta={<Button href="/services/lifestyle-concierge" variant="outline">{t("lifestyle.cta")}</Button>}
+            />
 
-      <Steps kicker={tSteps("kicker")} title={tSteps("title")} steps={tSteps.raw("items")} />
+            <Experience
+                kicker={t("experience.kicker")}
+                title={t("experience.title")}
+                text={t("experience.text")}
+                captions={t.raw("experience.items")}
+                media={MEDIA.experience}
+            />
 
-      <Membership />
+            <Steps kicker={tSteps("kicker")} title={tSteps("title")} steps={tSteps.raw("items")} />
 
-      {FEATURES.journal && <Journal />}
+            <Membership />
 
-      <ContactBlock />
+            {FEATURES.journal && <Journal />}
 
-      <ClosingBanner
-        title={t("closing.title")}
-        media={MEDIA.closing}
-        action={<Button href="/contact">{nav("requestCall")}</Button>}
-      />
-    </main>
-  );
+            <ContactBlock />
+
+            <ClosingBanner
+                title={t("closing.title")}
+                media={MEDIA.closing}
+                action={<Button href="/contact">{nav("requestCall")}</Button>}
+            />
+        </main>
+    );
 }

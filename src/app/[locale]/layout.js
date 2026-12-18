@@ -7,8 +7,23 @@ import { fontVariables } from "@/lib/fonts";
 import SmoothScroll from "@/components/motion/SmoothScroll";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
+import Intro from "@/components/layout/Intro";
+
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
+
+// Runs before first paint: decides whether to show the intro, so there's no flash
+const introScript = `
+try {
+  var h = document.documentElement;
+  if (sessionStorage.getItem('ee-intro') || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    h.classList.add('intro-skip');
+  } else {
+    h.classList.add('intro-active');
+  }
+} catch (e) {}
+`;
+
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -51,10 +66,14 @@ export default async function LocaleLayout({ children, params }) {
   setRequestLocale(locale);
 
   return (
-    <html lang={locale} dir={getDir(locale)} className={fontVariables}>
+    <html lang={locale} dir={getDir(locale)} className={fontVariables} suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: introScript }} />
+      </head>
       <body>
         <NextIntlClientProvider>
           <SmoothScroll>
+            <Intro />
             <Header />
             {children}
             <Footer />

@@ -1,0 +1,32 @@
+{
+    "Presence": {
+      "kicker": "Our network",
+      "line1": "Rooted in the Emirates.",
+      "line2": "Connected to the world.",
+      "text": "Every journey is coordinated from Dubai, with offices in the Emirates and trusted partners in the cities and destinations our clients visit most.",
+      "cta": "Explore our locations",
+      "hint": "Drag to explore · Tap a city",
+      "aria": "Interactive globe showing the Emirates Elite network: offices in Dubai and Abu Dhabi, partners across the Gulf and Europe, and destinations worldwide.",
+      "channels": {
+        "label": "Reach us on",
+        "whatsapp": "WhatsApp",
+        "call": "Phone",
+        "email": "Email"
+      },
+      "destinations": {
+        "new-york": "New York",
+        "los-angeles": "Los Angeles",
+        "miami": "Miami",
+        "sao-paulo": "São Paulo",
+        "milan": "Milan",
+        "istanbul": "Istanbul",
+        "cape-town": "Cape Town",
+        "mumbai": "Mumbai",
+        "maldives": "Maldives",
+        "singapore": "Singapore",
+        "hong-kong": "Hong Kong",
+        "tokyo": "Tokyo",
+        "sydney": "Sydney"
+      }
+    }
+  }

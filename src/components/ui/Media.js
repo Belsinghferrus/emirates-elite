@@ -1,7 +1,8 @@
 import Image from "next/image";
+import { useLocale } from "next-intl";
+import manifest from "@/content/image-manifest.json";
 import Placeholder from "./Placeholder";
 
-/** Fills its (relative or absolute) parent. Shows the real image, or a labelled placeholder until one exists. */
 export default function Media({
   src,
   alt = "",
@@ -9,8 +10,28 @@ export default function Media({
   sizes = "100vw",
   priority = false,
   tone = "dark",
+  position, // focal point, e.g. "50% 30%"
   className = "object-cover",
 }) {
-  if (!src) return <Placeholder label={label || alt || "Image"} tone={tone} />;
-  return <Image src={src} alt={alt} fill sizes={sizes} priority={priority} className={className} />;
+  const locale = useLocale();
+  const info = src ? manifest[src] : null;
+
+  // No file yet: keep the labelled placeholder
+  if (!info) return <Placeholder label={label || "Image"} tone={tone} />;
+
+  const altText = typeof alt === "object" ? alt[locale] ?? alt.en ?? "" : alt;
+
+  return (
+    <Image
+      src={src}
+      alt={altText}
+      fill
+      sizes={sizes}
+      priority={priority}
+      placeholder="blur"
+      blurDataURL={info.blurDataURL}
+      className={className}
+      style={position ? { objectPosition: position } : undefined}
+    />
+  );
 }

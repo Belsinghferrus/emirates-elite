@@ -2,6 +2,7 @@
 
 import { useRef } from "react";
 import { gsap, useGSAP } from "@/lib/gsap";
+import { introDelay } from "@/lib/intro";
 
 export default function SplitLines({
   lines = [],
@@ -22,7 +23,7 @@ export default function SplitLines({
           duration: 1.3,
           ease: "expo.out",
           stagger,
-          delay,
+          delay: onScroll ? delay : delay + introDelay(),
           scrollTrigger: onScroll ? { trigger: ref.current, start: "top 85%", once: true } : undefined,
         });
       });

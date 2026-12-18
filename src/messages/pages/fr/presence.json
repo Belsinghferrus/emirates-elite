@@ -1,0 +1,32 @@
+{
+    "Presence": {
+      "kicker": "Notre réseau",
+      "line1": "Ancrés aux Émirats.",
+      "line2": "Reliés au monde entier.",
+      "text": "Chaque voyage est coordonné depuis Dubaï, avec des bureaux aux Émirats et des partenaires de confiance dans les villes et destinations que nos clients fréquentent le plus.",
+      "cta": "Découvrir nos implantations",
+      "hint": "Faites glisser pour explorer · Touchez une ville",
+      "aria": "Globe interactif montrant le réseau Emirates Elite : bureaux à Dubaï et Abou Dhabi, partenaires dans le Golfe et en Europe, et destinations dans le monde entier.",
+      "channels": {
+        "label": "Joignez-nous sur",
+        "whatsapp": "WhatsApp",
+        "call": "Téléphone",
+        "email": "E-mail"
+      },
+      "destinations": {
+        "new-york": "New York",
+        "los-angeles": "Los Angeles",
+        "miami": "Miami",
+        "sao-paulo": "São Paulo",
+        "milan": "Milan",
+        "istanbul": "Istanbul",
+        "cape-town": "Le Cap",
+        "mumbai": "Bombay",
+        "maldives": "Maldives",
+        "singapore": "Singapour",
+        "hong-kong": "Hong Kong",
+        "tokyo": "Tokyo",
+        "sydney": "Sydney"
+      }
+    }
+  }

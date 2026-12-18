@@ -29,7 +29,12 @@ export default function SmoothScroll({ children }) {
     gsap.ticker.add(tick);
     gsap.ticker.lagSmoothing(0);
     setLenis(instance);
-
+    // Keep the page still while the intro plays
+    if (document.documentElement.classList.contains("intro-active")) {
+        instance.stop();
+        window.addEventListener("intro:done", () => instance.start(), { once: true });
+      }
+      
     return () => {
       gsap.ticker.remove(tick);
       instance.destroy();
