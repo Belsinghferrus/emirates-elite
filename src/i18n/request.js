@@ -3,7 +3,7 @@ import { hasLocale } from "next-intl";
 import { routing } from "./routing";
 
 // Per-page message files in src/messages/pages/{locale}/. Add new pages here.
-const PAGES = ["story", "membership", "servicesIndex"];
+const PAGES = ["story", "membership", "servicesIndex", "locations", "contact", "legal"];
 
 export default getRequestConfig(async ({ requestLocale }) => {
   const requested = await requestLocale;

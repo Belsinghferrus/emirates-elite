@@ -7,4 +7,9 @@ export const SITE = {
       instagram: "https://www.instagram.com/",
       linkedin: "https://www.linkedin.com/",
     },
+    emails: {
+      press: "press@emirateselite.ae",
+      careers: "careers@emirateselite.ae",
+      partners: "partners@emirateselite.ae",
+    },
   };

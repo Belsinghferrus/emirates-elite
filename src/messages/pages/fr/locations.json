@@ -1,0 +1,27 @@
+{
+    "Locations": {
+      "meta": {
+        "title": "Implantations",
+        "description": "Emirates Elite est basée à Dubaï et Abou Dhabi, avec un réseau de partenaires de confiance dans le Golfe et en Europe."
+      },
+      "hero": {
+        "kicker": "Implantations",
+        "lines": ["Ancrés aux Émirats.", "Présents partout où vous voyagez."],
+        "sub": "Chaque voyage est coordonné depuis Dubaï, avec des bureaux aux Émirats et des partenaires de confiance dans les villes que nos clients fréquentent le plus."
+      },
+      "types": { "office": "Bureaux", "partner": "Réseau partenaire" },
+      "labels": { "localTime": "Heure locale", "services": "Services", "enquire": "Préparer un voyage" },
+      "cities": {
+        "dubai": { "name": "Dubaï", "role": "Siège", "text": "Notre centre de coordination, ouvert jour et nuit. Chaque voyage, où qu’il mène, est piloté d’ici.", "services": "Tous les services" },
+        "abu-dhabi": { "name": "Abou Dhabi", "role": "Bureau", "text": "Au service de la capitale, des délégations gouvernementales et des grands événements de la saison.", "services": "Tous les services" },
+        "riyadh": { "name": "Riyad", "role": "Réseau partenaire", "text": "Chauffeurs, protection et services aéroportuaires dans tout le Royaume, coordonnés depuis Dubaï.", "services": "Chauffeurs · Protection · Aéroport" },
+        "doha": { "name": "Doha", "role": "Réseau partenaire", "text": "Chauffeurs, aéroport et logistique événementielle au Qatar.", "services": "Chauffeurs · Aéroport · Événements" },
+        "london": { "name": "Londres", "role": "Réseau partenaire", "text": "Chauffeurs, chauffeurs de sécurité et aviation privée à Londres et dans tout le Royaume-Uni.", "services": "Chauffeurs · Sécurité · Aviation" },
+        "paris": { "name": "Paris", "role": "Réseau partenaire", "text": "Chauffeurs, conciergerie et logistique des fashion weeks à Paris.", "services": "Chauffeurs · Conciergerie · Événements" },
+        "geneva": { "name": "Genève", "role": "Réseau partenaire", "text": "Un transport discret pour la banque, la diplomatie et les Alpes.", "services": "Chauffeurs · Sécurité" },
+        "monaco": { "name": "Monaco", "role": "Réseau partenaire", "text": "Arrivées en yacht, week-ends de course et saison sur la Riviera.", "services": "Yacht · Événements · Chauffeurs" }
+      },
+      "sample": "Réseau d’exemple, à confirmer avec le client.",
+      "closing": "Où que la journée vous mène, la même équipe vous accompagne."
+    }
+  }

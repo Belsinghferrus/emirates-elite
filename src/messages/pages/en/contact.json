@@ -1,0 +1,36 @@
+{
+    "ContactPage": {
+      "meta": {
+        "title": "Contact",
+        "description": "Contact Emirates Elite by phone, WhatsApp or email. A member of our team replies within one hour, day or night."
+      },
+      "hero": {
+        "kicker": "Contact",
+        "lines": ["Tell us where", "you need to be."],
+        "sub": "Ask a question or request a quote, without obligation. A member of our team replies within one hour, day or night."
+      },
+      "channels": {
+        "call": "Call us",
+        "whatsapp": "WhatsApp",
+        "whatsappValue": "Message the team",
+        "email": "Email"
+      },
+      "hours": "Available 24 hours a day, 7 days a week, in Arabic, English and French.",
+      "offices": {
+        "kicker": "Visit us",
+        "title": "Our offices",
+        "maps": "Open in Maps",
+        "items": [
+          { "name": "Dubai", "address": "Dubai International Financial Centre, Dubai, UAE", "note": "Headquarters · by appointment" },
+          { "name": "Abu Dhabi", "address": "Al Maryah Island, Abu Dhabi, UAE", "note": "Office · by appointment" }
+        ]
+      },
+      "other": {
+        "kicker": "Other enquiries",
+        "press": "Press and media",
+        "careers": "Careers",
+        "partners": "Partnerships"
+      },
+      "sample": "Sample addresses and contact details, to be replaced before launch."
+    }
+  }

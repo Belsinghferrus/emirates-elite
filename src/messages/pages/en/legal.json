@@ -1,0 +1,35 @@
+{
+    "Legal": {
+      "kicker": "Legal",
+      "toc": "On this page",
+      "updated": "Last updated: {date}",
+      "templateNotice": "Template text. This page must be reviewed and completed by a qualified lawyer before the site goes live.",
+      "questions": "Questions about this page? Contact us at",
+      "privacy": {
+        "title": "Privacy policy",
+        "updated": "18 December 2026",
+        "intro": "This policy explains how Emirates Elite collects, uses and protects personal data when you use this website or our services.",
+        "sections": [
+          { "id": "who-we-are", "title": "Who we are", "body": ["Emirates Elite (“we”, “us”) provides private travel, security and lifestyle services from the United Arab Emirates. We are responsible for the personal data described in this policy."] },
+          { "id": "what-we-collect", "title": "What we collect", "body": ["When you contact us, we collect the details you provide, such as your name, phone number, email address, location and the content of your request.", "When you use our services, we may also process travel details, preferences and, where required by law, identification documents."] },
+          { "id": "how-we-use-it", "title": "How we use it", "body": ["We use your data to respond to enquiries, arrange and deliver services, meet legal obligations and, with your consent, send occasional updates. We do not sell personal data."] },
+          { "id": "sharing", "title": "Who we share it with", "body": ["We share only what is necessary with trusted partners who help deliver your service, such as operators, hotels and chauffeurs, under confidentiality obligations, and with authorities where the law requires."] },
+          { "id": "security", "title": "Keeping it safe", "body": ["We keep data only as long as needed for the purposes above or as required by law, and protect it with appropriate technical and organisational measures."] },
+          { "id": "your-rights", "title": "Your rights", "body": ["Depending on where you live, you may have the right to access, correct or delete your data, or to object to certain uses. To make a request, contact us using the address below."] }
+        ]
+      },
+      "terms": {
+        "title": "Terms & conditions",
+        "updated": "18 December 2026",
+        "intro": "These terms govern your use of the Emirates Elite website. Our services are provided under separate written agreements or booking confirmations.",
+        "sections": [
+          { "id": "about", "title": "About these terms", "body": ["By using this website you agree to these terms. Service agreements and booking confirmations take precedence over these terms where they differ."] },
+          { "id": "bookings", "title": "Bookings and quotes", "body": ["Quotes are based on the information you provide and are subject to availability until confirmed in writing."] },
+          { "id": "partners", "title": "Third-party providers", "body": ["Some services are delivered by vetted third-party operators. We select them carefully, and their own terms may also apply."] },
+          { "id": "content", "title": "Website content", "body": ["Content on this website is for general information and may change without notice. Images may be illustrative."] },
+          { "id": "liability", "title": "Liability", "body": ["To the extent permitted by law, we are not liable for indirect or consequential losses arising from use of this website."] },
+          { "id": "law", "title": "Governing law", "body": ["These terms are governed by the laws of the United Arab Emirates."] }
+        ]
+      }
+    }
+  }

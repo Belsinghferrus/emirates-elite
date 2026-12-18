@@ -1,0 +1,27 @@
+{
+    "Locations": {
+      "meta": {
+        "title": "Locations",
+        "description": "Emirates Elite is based in Dubai and Abu Dhabi, with a trusted partner network across the Gulf and Europe."
+      },
+      "hero": {
+        "kicker": "Locations",
+        "lines": ["Rooted in the Emirates.", "Present wherever you travel."],
+        "sub": "Every journey is coordinated from Dubai, with offices in the Emirates and trusted partners in the cities our clients visit most."
+      },
+      "types": { "office": "Offices", "partner": "Partner network" },
+      "labels": { "localTime": "Local time", "services": "Services", "enquire": "Plan a journey" },
+      "cities": {
+        "dubai": { "name": "Dubai", "role": "Headquarters", "text": "Our coordination centre, open around the clock. Every journey, wherever it goes, is managed from here.", "services": "All services" },
+        "abu-dhabi": { "name": "Abu Dhabi", "role": "Office", "text": "Serving the capital, government delegations and the season’s major events.", "services": "All services" },
+        "riyadh": { "name": "Riyadh", "role": "Partner network", "text": "Chauffeurs, protection and airport services across the Kingdom, coordinated from Dubai.", "services": "Chauffeurs · Protection · Airport" },
+        "doha": { "name": "Doha", "role": "Partner network", "text": "Chauffeurs, airport and event logistics in Qatar.", "services": "Chauffeurs · Airport · Events" },
+        "london": { "name": "London", "role": "Partner network", "text": "Chauffeurs, security drivers and private aviation in London and across the UK.", "services": "Chauffeurs · Security · Aviation" },
+        "paris": { "name": "Paris", "role": "Partner network", "text": "Chauffeurs, concierge and fashion week logistics in Paris.", "services": "Chauffeurs · Concierge · Events" },
+        "geneva": { "name": "Geneva", "role": "Partner network", "text": "Discreet ground transport for banking, diplomacy and the Alps.", "services": "Chauffeurs · Security" },
+        "monaco": { "name": "Monaco", "role": "Partner network", "text": "Yacht arrivals, race weekends and the Riviera season.", "services": "Yacht · Events · Chauffeurs" }
+      },
+      "sample": "Sample network, to be confirmed with the client.",
+      "closing": "Wherever the day takes you, the same team is with you."
+    }
+  }

@@ -1,0 +1,35 @@
+{
+    "Legal": {
+      "kicker": "Mentions légales",
+      "toc": "Sur cette page",
+      "updated": "Dernière mise à jour : {date}",
+      "templateNotice": "Texte modèle. Cette page doit être relue et complétée par un juriste qualifié avant la mise en ligne du site.",
+      "questions": "Des questions sur cette page ? Écrivez-nous à",
+      "privacy": {
+        "title": "Politique de confidentialité",
+        "updated": "18 décembre 2026",
+        "intro": "Cette politique explique comment Emirates Elite collecte, utilise et protège les données personnelles lorsque vous utilisez ce site ou nos services.",
+        "sections": [
+          { "id": "who-we-are", "title": "Qui sommes-nous", "body": ["Emirates Elite (« nous ») fournit des services de voyage privé, de sécurité et d’art de vivre depuis les Émirats arabes unis. Nous sommes responsables des données personnelles décrites dans cette politique."] },
+          { "id": "what-we-collect", "title": "Données collectées", "body": ["Lorsque vous nous contactez, nous collectons les informations que vous fournissez, comme votre nom, votre numéro de téléphone, votre adresse e-mail, votre localisation et le contenu de votre demande.", "Lorsque vous utilisez nos services, nous pouvons également traiter vos informations de voyage, vos préférences et, lorsque la loi l’exige, des pièces d’identité."] },
+          { "id": "how-we-use-it", "title": "Utilisation des données", "body": ["Nous utilisons vos données pour répondre à vos demandes, organiser et fournir nos services, respecter nos obligations légales et, avec votre accord, vous adresser des informations occasionnelles. Nous ne vendons pas de données personnelles."] },
+          { "id": "sharing", "title": "Partage des données", "body": ["Nous ne partageons que le strict nécessaire avec des partenaires de confiance qui contribuent à votre service, comme les opérateurs, hôtels et chauffeurs, sous obligation de confidentialité, et avec les autorités lorsque la loi l’exige."] },
+          { "id": "security", "title": "Conservation et sécurité", "body": ["Nous conservons les données uniquement le temps nécessaire aux finalités ci-dessus ou exigé par la loi, et les protégeons par des mesures techniques et organisationnelles appropriées."] },
+          { "id": "your-rights", "title": "Vos droits", "body": ["Selon votre lieu de résidence, vous pouvez avoir le droit d’accéder à vos données, de les rectifier ou de les supprimer, ou de vous opposer à certains usages. Pour exercer ces droits, contactez-nous à l’adresse ci-dessous."] }
+        ]
+      },
+      "terms": {
+        "title": "Conditions générales",
+        "updated": "18 décembre 2026",
+        "intro": "Ces conditions régissent l’utilisation du site Emirates Elite. Nos services sont fournis dans le cadre d’accords écrits ou de confirmations de réservation distincts.",
+        "sections": [
+          { "id": "about", "title": "À propos de ces conditions", "body": ["En utilisant ce site, vous acceptez ces conditions. Les contrats de service et confirmations de réservation prévalent sur ces conditions en cas de divergence."] },
+          { "id": "bookings", "title": "Réservations et devis", "body": ["Les devis sont établis sur la base des informations que vous fournissez et restent soumis à disponibilité jusqu’à confirmation écrite."] },
+          { "id": "partners", "title": "Prestataires tiers", "body": ["Certains services sont assurés par des opérateurs tiers vérifiés. Nous les sélectionnons avec soin, et leurs propres conditions peuvent également s’appliquer."] },
+          { "id": "content", "title": "Contenu du site", "body": ["Le contenu de ce site est fourni à titre d’information générale et peut être modifié sans préavis. Les images peuvent être illustratives."] },
+          { "id": "liability", "title": "Responsabilité", "body": ["Dans les limites permises par la loi, nous ne sommes pas responsables des pertes indirectes ou consécutives liées à l’utilisation de ce site."] },
+          { "id": "law", "title": "Droit applicable", "body": ["Ces conditions sont régies par le droit des Émirats arabes unis."] }
+        ]
+      }
+    }
+  }

@@ -1,0 +1,36 @@
+{
+    "ContactPage": {
+      "meta": {
+        "title": "Contact",
+        "description": "Contactez Emirates Elite par téléphone, WhatsApp ou e-mail. Un membre de notre équipe vous répond dans l’heure, de jour comme de nuit."
+      },
+      "hero": {
+        "kicker": "Contact",
+        "lines": ["Dites-nous où", "vous devez être."],
+        "sub": "Posez une question ou demandez un devis, sans engagement. Un membre de notre équipe vous répond dans l’heure, de jour comme de nuit."
+      },
+      "channels": {
+        "call": "Appelez-nous",
+        "whatsapp": "WhatsApp",
+        "whatsappValue": "Écrire à l’équipe",
+        "email": "E-mail"
+      },
+      "hours": "Disponibles 24 h/24, 7 j/7, en arabe, en anglais et en français.",
+      "offices": {
+        "kicker": "Nous rendre visite",
+        "title": "Nos bureaux",
+        "maps": "Ouvrir dans Maps",
+        "items": [
+          { "name": "Dubaï", "address": "Dubai International Financial Centre, Dubaï, Émirats arabes unis", "note": "Siège · sur rendez-vous" },
+          { "name": "Abou Dhabi", "address": "Al Maryah Island, Abou Dhabi, Émirats arabes unis", "note": "Bureau · sur rendez-vous" }
+        ]
+      },
+      "other": {
+        "kicker": "Autres demandes",
+        "press": "Presse et médias",
+        "careers": "Carrières",
+        "partners": "Partenariats"
+      },
+      "sample": "Adresses et coordonnées d’exemple, à remplacer avant la mise en ligne."
+    }
+  }

@@ -36,6 +36,18 @@ export const MEDIA = {
     standards: ph("Story: chauffeur in training, full-bleed"),
   },
   membershipHero: ph("Membership: private lounge interior, portrait"),
+
+
+  locations: {
+    dubai: ph("Dubai: skyline at blue hour"),
+    "abu-dhabi": ph("Abu Dhabi: corniche at dusk"),
+    riyadh: ph("Riyadh: skyline at night"),
+    doha: ph("Doha: West Bay towers"),
+    london: ph("London: Mayfair street, evening"),
+    paris: ph("Paris: avenue at night"),
+    geneva: ph("Geneva: lakefront"),
+    monaco: ph("Monaco: harbour with yachts"),
+  },
 };
 
 
