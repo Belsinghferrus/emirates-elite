@@ -1,267 +1,210 @@
 {
-    "Metadata": {
-        "brand": "Emirates Elite",
-        "title": "Emirates Elite | Voyage et mobilité dans le monde",
-        "description": "Chauffeurs, aviation privée, protection rapprochée, yachts et conciergerie pour dirigeants, maisons royales, personnalités et family offices."
-    },
-    "Nav": {
-        "transportation": "Transport",
-        "security": "Sécurité",
-        "travel": "Voyage",
-        "lifestyle": "Art de vivre",
-        "membership": "Adhésion",
-        "locations": "Implantations",
-        "about": "À propos",
-        "ourStory": "Notre histoire",
-        "journal": "Journal",
-        "contact": "Contact",
-        "requestCall": "Être rappelé",
-        "menu": "Menu",
-        "close": "Fermer",
-        "intro": {
-            "transportation": "Sur la route et dans les airs, au rythme de votre agenda.",
-            "security": "Une protection présente, préparée et discrète.",
-            "travel": "Chaque correspondance assurée, du trottoir à la cabine jusqu’au quai.",
-            "lifestyle": "Réceptions, accès privilégiés et demandes hors du commun.",
-            "about": "Une maison de voyage privé ancrée aux Émirats."
-        }
-    },
-    "Services": {
-        "chauffeur-service": {
-            "name": "Service de chauffeur",
-            "short": "Des chauffeurs discrets et une flotte choisie pour l’occasion."
-        },
-        "private-jet": {
-            "name": "Jet privé",
-            "short": "Du jet léger au long-courrier, organisé en quelques heures."
-        },
-        "helicopter": {
-            "name": "Hélicoptère",
-            "short": "Évitez la circulation entre ville, côte et désert."
-        },
-        "close-protection": {
-            "name": "Protection rapprochée",
-            "short": "Des officiers formés, d’une présence discrète."
-        },
-        "security-driver": {
-            "name": "Chauffeur de sécurité",
-            "short": "Formés à la conduite défensive et d’évasion."
-        },
-        "vip-airport": {
-            "name": "Aéroport VIP & coupe-file",
-            "short": "Accueil et assistance du trottoir à la cabine."
-        },
-        "yacht": {
-            "name": "Gestion de voyages en yacht",
-            "short": "Affrètement, équipage et logistique à terre."
-        },
-        "business-travel": {
-            "name": "Voyages d’affaires",
-            "short": "Des itinéraires de dirigeants, gérés de bout en bout."
-        },
-        "events": {
-            "name": "Événements & réceptions",
-            "short": "Transport et hospitalité pour chaque invité."
-        },
-        "lifestyle-concierge": {
-            "name": "Conciergerie de luxe",
-            "short": "Tables, accès et l’impossible, sur demande."
-        }
-    },
-    "Common": {
-        "tagline": "Voyage et mobilité dans le monde",
-        "learnMore": "En savoir plus",
-        "viewAll": "Tout voir",
-        "previous": "Précédent",
-        "next": "Suivant",
-        "sample": "Contenu d’exemple"
-    },
-    "LanguageSwitcher": {
-        "label": "Langue"
-    },
-    "Home": {
-        "hero": {
-            "eyebrow": "Maison de voyage privé & d’art de vivre, Émirats",
-            "line1": "La référence",
-            "line2": "du voyage privé,",
-            "line3": "née aux Émirats.",
-            "sub": "Chauffeurs, aviation, protection et accès privilégiés pour dirigeants, maisons royales, personnalités et family offices.",
-            "cta2": "Découvrir nos services",
-            "meta": "Dubaï · Abou Dhabi · Monde entier",
-            "scroll": "Défiler"
-        },
-        "intro": {
-            "kicker": "Emirates Elite",
-            "text": "Emirates Elite réunit chauffeurs, aviation privée, protection et conciergerie sous un même toit. Un seul appel, un seul coordinateur, et chaque détail de votre voyage pris en charge avec la discrétion qui fait la réputation de la région.",
-            "cta": "Notre histoire"
-        },
-        "services": {
-            "eyebrow": "Notre savoir-faire",
-            "title": "Nos services",
-            "intro": "Une seule équipe pour chaque étape du voyage, sur terre, dans les airs et en mer."
-        },
-        "marquee": [
-            "Dubaï",
-            "Abou Dhabi",
-            "Riyad",
-            "Doha",
-            "Londres",
-            "Paris",
-            "Genève",
-            "Monaco",
-            "Maldives"
-        ],
-        "quotes": {
-            "eyebrow": "Notre exigence",
-            "by": "L’exigence Emirates Elite",
-            "items": [
-                "La discrétion n’est pas un service en plus. C’est notre façon de travailler.",
-                "Le plus beau voyage est celui auquel vous n’avez jamais à penser.",
-                "Chaque détail réglé avant même que vous le demandiez.",
-                "Arrivez serein, où que la journée vous mène."
-            ]
-        },
-        "why": {
-            "kicker": "Pourquoi nous",
-            "title": "Pourquoi Emirates Elite ?",
-            "intro": "La confiance de ceux dont le temps, la vie privée et la sécurité ne laissent aucune place au hasard.",
-            "items": [
-                {
-                    "title": "La discrétion par principe",
-                    "text": "Votre nom, vos projets et vos invités ne sont partagés qu’avec ceux qui en ont besoin, sous accord de confidentialité."
-                },
-                {
-                    "title": "Toujours joignables",
-                    "text": "Une vraie personne répond jour et nuit, en arabe, en anglais ou en français."
-                },
-                {
-                    "title": "Une équipe intégrée",
-                    "text": "Coordinateurs, chauffeurs et officiers de protection qui travaillent pour nous, pas une application."
-                },
-                {
-                    "title": "Entièrement sur mesure",
-                    "text": "Chaque itinéraire est construit autour de vous. Rien n’est un forfait."
-                },
-                {
-                    "title": "Racines dans le Golfe, portée mondiale",
-                    "text": "Basés aux Émirats, avec des partenaires de confiance en Europe, en Asie et aux Amériques."
-                }
-            ]
-        },
-        "lifestyle": {
-            "kicker": "Au-delà du voyage",
-            "title": "Une conciergerie de vie pour le quotidien comme pour l’exceptionnel.",
-            "text": "Un lifestyle manager personnel sur WhatsApp à toute heure, pour la table, l’accès et la demande qui n’entre dans aucune case.",
-            "cta": "Découvrir la conciergerie",
-            "items": [
-                {
-                    "title": "Gastronomie & nuits",
-                    "text": "La table que tout le monde veut, ce soir."
-                },
-                {
-                    "title": "Accès exclusifs",
-                    "text": "Visites privées, spectacles complets, premiers rangs."
-                },
-                {
-                    "title": "Événements privés",
-                    "text": "Dîners, lancements et célébrations, entièrement produits."
-                },
-                {
-                    "title": "Résidences",
-                    "text": "Villas, yachts et demeures, à louer ou à trouver."
-                },
-                {
-                    "title": "Art & collection",
-                    "text": "Conseillers, foires et ventes privées."
-                },
-                {
-                    "title": "Mariages",
-                    "text": "Chaque invité, chaque voiture, chaque instant, orchestrés."
-                }
-            ]
-        },
-        "experience": {
-            "kicker": "L’expérience",
-            "title": "Des moments que nous orchestrons chaque semaine.",
-            "text": "De la première lumière sur la piste à la dernière sur les dunes.",
-            "items": [
-                "Départ à l’aube d’un terminal privé",
-                "Le littoral à l’heure dorée",
-                "Un transfert silencieux à travers la ville",
-                "Coucher de soleil sur l’eau",
-                "Dîner au cœur des dunes"
-            ]
-        },
-        "membership": {
-  "kicker": "Adhésion",
-  "title": "Du quotidien à l’extraordinaire, une seule équipe de confiance.",
-  "cta": "Découvrir l’adhésion",
-  "tileCta": "Découvrir",
-  "private": {
-    "title": "Privé",
-    "text": "Pour les particuliers et les familles qui souhaitent une seule équipe de confiance pour le voyage, la protection et l’art de vivre.",
-    "points": ["Un lifestyle manager dédié", "Priorité sur les véhicules et les appareils", "Tarifs préférentiels dans les hôtels partenaires", "Demandes par WhatsApp, jour et nuit"]
+  "Metadata": {
+    "brand": "Emirates Elite",
+    "title": "Emirates Elite | Voyage et mobilité dans le monde",
+    "description": "Chauffeurs, aviation privée, protection rapprochée, yachts et conciergerie pour dirigeants, maisons royales, personnalités et family offices."
   },
-  "corporate": {
-    "title": "Entreprise",
-    "text": "Pour les entreprises, les family offices et les délégations gouvernementales.",
-    "points": ["Chargé de compte et service voyages dédié", "Facturation mensuelle consolidée", "Rapports de devoir de protection", "Logistique d’événements et de délégations"]
-  }
-},
-"journal": { "kicker": "Journal", "title": "Récits et guides", "viewAll": "Tout voir" },
-"closing": { "title": "La référence du voyage privé, née aux Émirats." }
-    },
-
-    "membership": {
-  "kicker": "Adhésion",
-  "title": "Du quotidien à l’extraordinaire, une seule équipe de confiance.",
-  "cta": "Découvrir l’adhésion",
-  "tileCta": "Découvrir",
-  "private": {
-    "title": "Privé",
-    "text": "Pour les particuliers et les familles qui souhaitent une seule équipe de confiance pour le voyage, la protection et l’art de vivre.",
-    "points": ["Un lifestyle manager dédié", "Priorité sur les véhicules et les appareils", "Tarifs préférentiels dans les hôtels partenaires", "Demandes par WhatsApp, jour et nuit"]
-  },
-  "corporate": {
-    "title": "Entreprise",
-    "text": "Pour les entreprises, les family offices et les délégations gouvernementales.",
-    "points": ["Chargé de compte et service voyages dédié", "Facturation mensuelle consolidée", "Rapports de devoir de protection", "Logistique d’événements et de délégations"]
-  }
-},
-"journal": { "kicker": "Journal", "title": "Récits et guides", "viewAll": "Tout voir" },
-"closing": { "title": "La référence du voyage privé, née aux Émirats." },
-
-    "Steps": {
-        "kicker": "Comment ça marche",
-        "title": "Trois étapes vers n’importe où.",
-        "items": [
-            {
-                "title": "Parlez à notre équipe",
-                "text": "Appelez, écrivez ou envoyez un message. Un coordinateur répond dans l’heure."
-            },
-            {
-                "title": "Recevez votre programme",
-                "text": "Une proposition sur mesure, au tarif clair, généralement le jour même."
-            },
-            {
-                "title": "Voyagez l’esprit libre",
-                "text": "Un seul interlocuteur, de la première voiture au dernier atterrissage."
-            }
-        ]
-    },
-    "Footer": {
-        "tagline": "La référence du voyage privé, née aux Émirats.",
-        "about": "À propos",
-        "contact": "Contact",
-        "careers": "Carrières",
-        "privacy": "Politique de confidentialité",
-        "terms": "Conditions générales",
-        "sample": "Coordonnées d’exemple",
-        "rights": "© {year} Emirates Elite. Tous droits réservés."
-    },
-    "NotFound": {
-        "title": "Cette page a pris un autre chemin.",
-        "text": "La page que vous cherchez n’existe pas ou n’est plus disponible.",
-        "back": "Retour à l’accueil"
+  "Nav": {
+    "transportation": "Transport",
+    "security": "Sécurité",
+    "travel": "Voyage",
+    "lifestyle": "Art de vivre",
+    "membership": "Adhésion",
+    "locations": "Implantations",
+    "about": "À propos",
+    "ourStory": "Notre histoire",
+    "journal": "Journal",
+    "contact": "Contact",
+    "requestCall": "Être rappelé",
+    "menu": "Menu",
+    "close": "Fermer",
+    "intro": {
+      "transportation": "Sur la route et dans les airs, au rythme de votre agenda.",
+      "security": "Une protection présente, préparée et discrète.",
+      "travel": "Chaque correspondance assurée, du trottoir à la cabine jusqu’au quai.",
+      "lifestyle": "Réceptions, accès privilégiés et demandes hors du commun.",
+      "about": "Une maison de voyage privé ancrée aux Émirats."
     }
+  },
+  "Services": {
+    "chauffeur-service": { "name": "Service de chauffeur", "short": "Des chauffeurs discrets et une flotte choisie pour l’occasion." },
+    "private-jet": { "name": "Jet privé", "short": "Du jet léger au long-courrier, organisé en quelques heures." },
+    "helicopter": { "name": "Hélicoptère", "short": "Évitez la circulation entre ville, côte et désert." },
+    "close-protection": { "name": "Protection rapprochée", "short": "Des officiers formés, d’une présence discrète." },
+    "security-driver": { "name": "Chauffeur de sécurité", "short": "Formés à la conduite défensive et d’évasion." },
+    "vip-airport": { "name": "Aéroport VIP & coupe-file", "short": "Accueil et assistance du trottoir à la cabine." },
+    "yacht": { "name": "Gestion de voyages en yacht", "short": "Affrètement, équipage et logistique à terre." },
+    "business-travel": { "name": "Voyages d’affaires", "short": "Des itinéraires de dirigeants, gérés de bout en bout." },
+    "events": { "name": "Événements & réceptions", "short": "Transport et hospitalité pour chaque invité." },
+    "lifestyle-concierge": { "name": "Conciergerie de luxe", "short": "Tables, accès et l’impossible, sur demande." }
+  },
+  "Common": {
+    "tagline": "Voyage et mobilité dans le monde",
+    "learnMore": "En savoir plus",
+    "viewAll": "Tout voir",
+    "previous": "Précédent",
+    "next": "Suivant",
+    "sample": "Contenu d’exemple"
+  },
+  "LanguageSwitcher": { "label": "Langue" },
+  "Steps": {
+    "kicker": "Comment ça marche",
+    "title": "Trois étapes vers n’importe où.",
+    "items": [
+      { "title": "Parlez à notre équipe", "text": "Appelez, écrivez ou envoyez un message. Un coordinateur répond dans l’heure." },
+      { "title": "Recevez votre programme", "text": "Une proposition sur mesure, au tarif clair, généralement le jour même." },
+      { "title": "Voyagez l’esprit libre", "text": "Un seul interlocuteur, de la première voiture au dernier atterrissage." }
+    ]
+  },
+  "Home": {
+    "hero": {
+      "eyebrow": "Maison de voyage privé & d’art de vivre, Émirats",
+      "line1": "La référence",
+      "line2": "du voyage privé,",
+      "line3": "née aux Émirats.",
+      "sub": "Chauffeurs, aviation, protection et accès privilégiés pour dirigeants, maisons royales, personnalités et family offices.",
+      "cta2": "Découvrir nos services",
+      "meta": "Dubaï · Abou Dhabi · Monde entier",
+      "scroll": "Défiler"
+    },
+    "intro": {
+      "kicker": "Emirates Elite",
+      "text": "Emirates Elite réunit chauffeurs, aviation privée, protection et conciergerie sous un même toit. Un seul appel, un seul coordinateur, et chaque détail de votre voyage pris en charge avec la discrétion qui fait la réputation de la région.",
+      "cta": "Notre histoire"
+    },
+    "services": {
+      "eyebrow": "Notre savoir-faire",
+      "title": "Nos services",
+      "intro": "Une seule équipe pour chaque étape du voyage, sur terre, dans les airs et en mer."
+    },
+    "marquee": ["Dubaï", "Abou Dhabi", "Riyad", "Doha", "Londres", "Paris", "Genève", "Monaco", "Maldives"],
+    "why": {
+      "kicker": "Pourquoi nous",
+      "title": "Pourquoi Emirates Elite ?",
+      "intro": "La confiance de ceux dont le temps, la vie privée et la sécurité ne laissent aucune place au hasard.",
+      "items": [
+        { "title": "La discrétion par principe", "text": "Votre nom, vos projets et vos invités ne sont partagés qu’avec ceux qui en ont besoin, sous accord de confidentialité." },
+        { "title": "Toujours joignables", "text": "Une vraie personne répond jour et nuit, en arabe, en anglais ou en français." },
+        { "title": "Une équipe intégrée", "text": "Coordinateurs, chauffeurs et officiers de protection qui travaillent pour nous, pas une application." },
+        { "title": "Entièrement sur mesure", "text": "Chaque itinéraire est construit autour de vous. Rien n’est un forfait." },
+        { "title": "Racines dans le Golfe, portée mondiale", "text": "Basés aux Émirats, avec des partenaires de confiance en Europe, en Asie et aux Amériques." }
+      ]
+    },
+    "lifestyle": {
+      "kicker": "Au-delà du voyage",
+      "title": "Une conciergerie de vie pour le quotidien comme pour l’exceptionnel.",
+      "text": "Un lifestyle manager personnel sur WhatsApp à toute heure, pour la table, l’accès et la demande qui n’entre dans aucune case.",
+      "cta": "Découvrir la conciergerie",
+      "items": [
+        { "title": "Gastronomie & nuits", "text": "La table que tout le monde veut, ce soir." },
+        { "title": "Accès exclusifs", "text": "Visites privées, spectacles complets, premiers rangs." },
+        { "title": "Événements privés", "text": "Dîners, lancements et célébrations, entièrement produits." },
+        { "title": "Résidences", "text": "Villas, yachts et demeures, à louer ou à trouver." },
+        { "title": "Art & collection", "text": "Conseillers, foires et ventes privées." },
+        { "title": "Mariages", "text": "Chaque invité, chaque voiture, chaque instant, orchestrés." }
+      ]
+    },
+    "experience": {
+      "kicker": "L’expérience",
+      "title": "Des moments que nous orchestrons chaque semaine.",
+      "text": "De la première lumière sur la piste à la dernière sur les dunes.",
+      "items": [
+        "Départ à l’aube d’un terminal privé",
+        "Le littoral à l’heure dorée",
+        "Un transfert silencieux à travers la ville",
+        "Coucher de soleil sur l’eau",
+        "Dîner au cœur des dunes"
+      ]
+    },
+    "quotes": {
+      "eyebrow": "Notre exigence",
+      "by": "L’exigence Emirates Elite",
+      "items": [
+        "La discrétion n’est pas un service en plus. C’est notre façon de travailler.",
+        "Le plus beau voyage est celui auquel vous n’avez jamais à penser.",
+        "Chaque détail réglé avant même que vous le demandiez.",
+        "Arrivez serein, où que la journée vous mène."
+      ]
+    },
+    "membership": {
+      "kicker": "Adhésion",
+      "title": "Du quotidien à l’extraordinaire, une seule équipe de confiance.",
+      "cta": "Découvrir l’adhésion",
+      "tileCta": "Découvrir",
+      "private": {
+        "title": "Privé",
+        "text": "Pour les particuliers et les familles qui souhaitent une seule équipe de confiance pour le voyage, la protection et l’art de vivre.",
+        "points": ["Un lifestyle manager dédié", "Priorité sur les véhicules et les appareils", "Tarifs préférentiels dans les hôtels partenaires", "Demandes par WhatsApp, jour et nuit"]
+      },
+      "corporate": {
+        "title": "Entreprise",
+        "text": "Pour les entreprises, les family offices et les délégations gouvernementales.",
+        "points": ["Chargé de compte et service voyages dédié", "Facturation mensuelle consolidée", "Rapports de devoir de protection", "Logistique d’événements et de délégations"]
+      }
+    },
+    "journal": { "kicker": "Journal", "title": "Récits et guides", "viewAll": "Tout voir" },
+    "closing": { "title": "La référence du voyage privé, née aux Émirats." }
+  },
+  "ContactBlock": {
+    "kicker": "Parlez à notre équipe",
+    "title": "Dites-nous où vous devez être.",
+    "promise": "Posez une question ou demandez un devis, sans engagement. Un membre de notre équipe vous répond dans l’heure, de jour comme de nuit.",
+    "phone": "Téléphone",
+    "email": "E-mail",
+    "hours": "Disponibilité",
+    "hoursValue": "24 h/24, 7 j/7",
+    "whatsapp": "Écrivez-nous sur WhatsApp",
+    "sample": "Coordonnées d’exemple, à remplacer avant la mise en ligne."
+  },
+  "Form": {
+    "service": "Service",
+    "servicePlaceholder": "Choisissez un service",
+    "name": "Nom complet",
+    "phone": "Téléphone",
+    "email": "E-mail",
+    "location": "Ville ou lieu du service",
+    "message": "Comment pouvons-nous vous aider ?",
+    "submit": "Envoyer la demande",
+    "sending": "Envoi…",
+    "privacy": "En envoyant ce formulaire, vous acceptez notre politique de confidentialité.",
+    "successTitle": "Merci.",
+    "successText": "Un membre de notre équipe vous contactera dans l’heure.",
+    "again": "Envoyer une autre demande",
+    "extra": { "membership": "Adhésion", "careers": "Carrières", "other": "Autre" },
+    "errors": {
+      "required": "Veuillez remplir ce champ.",
+      "email": "Veuillez saisir une adresse e-mail valide.",
+      "phone": "Veuillez saisir un numéro valide, par ex. +971 50 123 4567.",
+      "failed": "Une erreur est survenue. Réessayez ou écrivez-nous sur WhatsApp."
+    }
+  },
+  "Journal": {
+    "categories": { "stories": "Récits", "guides": "Guides", "news": "Actualités" },
+    "sample": "Articles d’exemple, à remplacer par ceux du client."
+  },
+  "Footer": {
+    "tagline": "La référence du voyage privé, née aux Émirats.",
+    "about": "À propos",
+    "contact": "Contact",
+    "careers": "Carrières",
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions générales",
+    "sample": "Coordonnées d’exemple",
+    "rights": "© {year} Emirates Elite. Tous droits réservés."
+  },
+  "NotFound": {
+    "title": "Cette page a pris un autre chemin.",
+    "text": "La page que vous cherchez n’existe pas ou n’est plus disponible.",
+    "back": "Retour à l’accueil"
+  },
+  "ServicePage": {
+    "home": "Accueil",
+    "includedKicker": "Le service",
+    "included": "Ce qui est inclus",
+    "faqKicker": "Questions",
+    "faq": "Bon à savoir",
+    "relatedKicker": "Découvrir",
+    "related": "Services associés",
+    "whatsapp": "Écrivez-nous sur WhatsApp"
+  }
 }

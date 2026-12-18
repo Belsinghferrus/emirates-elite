@@ -1,0 +1,221 @@
+{
+    "chauffeur-service": {
+      "lines": ["Service de chauffeur,", "discrètement exceptionnel."],
+      "lead": "Des chauffeurs multilingues rigoureusement sélectionnés et une flotte de berlines, SUV et vans récents, pour un simple transfert ou une semaine entière de rendez-vous à travers les Émirats.",
+      "statement": "La voiture arrive en avance, le chauffeur connaît l’itinéraire, et la conversation reste dans la voiture.",
+      "body": [
+        "Chaque chauffeur fait l’objet d’une vérification d’antécédents, est formé à la conduite défensive et au protocole, et reçoit un briefing avant chaque mission. Votre coordinateur suit vos vols et votre agenda en temps réel, afin que chaque changement soit réglé avant même que vous le remarquiez.",
+        "Réservez un simple transfert, une journée à disposition ou un chauffeur attitré pour la saison. La flotte est choisie selon l’occasion : berlines exécutives, SUV blindés, monospaces et voitures de collection pour les mariages et les événements."
+      ],
+      "features": [
+        { "title": "Chauffeurs sélectionnés", "text": "Antécédents vérifiés, formés à la conduite défensive et au protocole, parlant arabe et anglais." },
+        { "title": "Une flotte pour chaque besoin", "text": "Berlines exécutives, SUV blindés, monospaces et voitures de collection pour les grandes occasions." },
+        { "title": "À l’heure ou dédié", "text": "Au transfert, à la journée, ou un chauffeur attitré pour toute la saison." },
+        { "title": "Un seul interlocuteur", "text": "Un coordinateur suit vos vols, ajuste les horaires et briefe votre chauffeur en temps réel." }
+      ],
+      "faq": [
+        { "q": "Combien de temps à l’avance faut-il réserver ?", "a": "À Dubaï et Abou Dhabi, nous pouvons généralement organiser une voiture en quelques heures. Pour les événements, la haute saison et les véhicules blindés, mieux vaut prévoir quelques jours." },
+        { "q": "Puis-je avoir le même chauffeur à chaque fois ?", "a": "Oui. Nos clients réguliers peuvent disposer d’un chauffeur attitré qui connaît leurs préférences, leurs trajets et leur agenda." },
+        { "q": "Intervenez-vous en dehors des Émirats ?", "a": "Nous organisons des chauffeurs dans tout le Golfe et, grâce à des partenaires de confiance, en Europe et au-delà, coordonnés par la même équipe." }
+      ],
+      "seo": "Service de chauffeur discret à Dubaï, Abou Dhabi et dans tous les Émirats : chauffeurs multilingues sélectionnés, berlines exécutives et SUV blindés, à l’heure ou dédiés."
+    },
+  
+    "private-jet": {
+      "lines": ["L’aviation privée,", "organisée en quelques heures."],
+      "lead": "D’un saut jusqu’à Riyad à un vol sans escale vers Londres, nous trouvons le bon appareil auprès d’opérateurs de confiance et réglons chaque détail au sol.",
+      "statement": "Le bon appareil, le bon équipage, et une voiture qui attend au pied de la passerelle.",
+      "body": [
+        "Nous ne sommes liés à aucune flotte. Pour chaque voyage, nous comparons les appareils d’opérateurs vérifiés selon l’autonomie, la cabine, la disponibilité et le prix, puis nous vous présentons une recommandation courte et claire.",
+        "Une fois votre confirmation reçue, nous prenons en charge tout ce qui entoure le vol : restauration et préférences de cabine, accueil en terminal privé et chauffeurs aux deux extrémités, pour que le voyage soit un seul et même service."
+      ],
+      "features": [
+        { "title": "Recherche d’appareils dans le monde entier", "text": "Opérateurs et appareils vérifiés, du jet léger à l’avion de ligne VIP." },
+        { "title": "Vols à vide", "text": "Nous surveillons les repositionnements pour vous faire économiser quand le calendrier le permet." },
+        { "title": "Restauration et cabine", "text": "Menus, fleurs, attentions et équipage selon vos préférences." },
+        { "title": "Correspondances sans couture", "text": "Un chauffeur au pied de l’avion au départ comme à l’arrivée, avec accueil en terminal privé." }
+      ],
+      "faq": [
+        { "q": "En combien de temps un jet peut-il être organisé ?", "a": "Selon l’itinéraire et la disponibilité des appareils, souvent en quelques heures. Nous vous confirmons des délais réalistes avant toute réservation." },
+        { "q": "Qu’est-ce qu’un vol à vide ?", "a": "Un vol pendant lequel un appareil se repositionne sans passagers. Lorsqu’il correspond à votre trajet et à vos horaires, il peut coûter nettement moins cher." },
+        { "q": "Organisez-vous des voyages en groupe ou en famille ?", "a": "Oui, du couple à la grande délégation, y compris avec animaux, bagages spéciaux et exigences alimentaires." }
+      ],
+      "seo": "Location de jet privé depuis Dubaï et Abou Dhabi : appareils légers à long-courriers d’opérateurs vérifiés, vols à vide, terminal privé et chauffeurs à l’arrivée comme au départ."
+    },
+  
+    "helicopter": {
+      "lines": ["Au-dessus de la circulation,", "à votre rythme."],
+      "lead": "Vols panoramiques le long du littoral, liaisons entre Dubaï et Abou Dhabi en moins d’une heure, ou accès direct à des refuges isolés dans le désert.",
+      "statement": "Quand la route prend trop de temps, le ciel est tout simplement le meilleur chemin.",
+      "body": [
+        "L’hélicoptère transforme un long trajet en un vol court et magnifique. Nous organisons des transferts directs entre héliports, aéroports, hôtels et domaines privés, calés sur le reste de votre journée.",
+        "Pour les grandes occasions, nous concevons des itinéraires panoramiques au-dessus des tours, des îles et des dunes, et coordonnons les atterrissages pour les week-ends de course, les mariages et les réceptions privées."
+      ],
+      "features": [
+        { "title": "Transferts directs", "text": "Entre héliports, aéroports, hôtels et domaines privés." },
+        { "title": "Vols panoramiques", "text": "Itinéraires privés au-dessus des tours, des îles et des dunes à l’heure dorée." },
+        { "title": "Arrivées événementielles", "text": "Atterrissages coordonnés pour les week-ends de course, les mariages et les réceptions privées." },
+        { "title": "La sécurité avant tout", "text": "Appareils bimoteurs et pilotes expérimentés d’opérateurs agréés." }
+      ],
+      "faq": [
+        { "q": "Combien de passagers peuvent voyager ?", "a": "La plupart de nos appareils accueillent de quatre à sept passagers, selon les bagages et l’itinéraire." },
+        { "q": "Que se passe-t-il si la météo change ?", "a": "La sécurité passe avant tout. Si un vol ne peut avoir lieu, nous réorganisons le transfert par la route ou le reprogrammons, sans démarche de votre part." },
+        { "q": "Un hélicoptère peut-il se poser à ma villa ou à mon hôtel ?", "a": "Oui, lorsqu’une zone d’atterrissage autorisée existe. Nous vérifions les autorisations et réglons les détails." }
+      ],
+      "seo": "Location d’hélicoptère aux Émirats : liaisons Dubaï–Abou Dhabi, vols panoramiques sur la côte et le désert, et arrivées événementielles avec des pilotes expérimentés."
+    },
+  
+    "close-protection": {
+      "lines": ["Une protection présente,", "et invisible."],
+      "lead": "Des officiers de protection rapprochée pour dirigeants, familles et personnalités, avec reconnaissance préalable des itinéraires et évaluation des menaces pour chaque mission.",
+      "statement": "La meilleure protection est celle que personne d’autre ne remarque.",
+      "body": [
+        "Chaque mission commence par une évaluation des risques liés aux lieux, aux itinéraires et aux horaires. Nous en tirons un dispositif adapté à la situation, d’un officier unique à une équipe coordonnée.",
+        "Nos officiers allient expérience et discrétion. Ils travaillent en étroite collaboration avec votre chauffeur et votre coordinateur, afin que la sécurité fasse partie du voyage au lieu de l’interrompre."
+      ],
+      "features": [
+        { "title": "Évaluation des menaces", "text": "Analyse des risques des lieux, itinéraires et horaires avant chaque mission." },
+        { "title": "Officiers expérimentés", "text": "Nombre d’entre eux issus de l’armée, de la police ou de la protection diplomatique." },
+        { "title": "Protection de la famille", "text": "Une couverture discrète pour les enfants, les résidences et le personnel de maison." },
+        { "title": "Sécurité événementielle", "text": "Des équipes de protection pour galas, lancements et célébrations privées." }
+      ],
+      "faq": [
+        { "q": "Comment déterminez-vous la taille de l’équipe ?", "a": "À partir de l’évaluation des risques : le profil de la personne protégée, les lieux, les itinéraires et l’agenda. Nous recommandons la plus petite équipe capable de couvrir correctement le risque." },
+        { "q": "Une protection peut-elle être organisée rapidement ?", "a": "Souvent, oui. Un court appel de briefing nous permet de commencer la préparation immédiatement." },
+        { "q": "Les officiers peuvent-ils nous accompagner à l’étranger ?", "a": "Oui, dans le respect des réglementations locales. Si nécessaire, nous travaillons avec des partenaires vérifiés sur place." }
+      ],
+      "seo": "Protection rapprochée à Dubaï et aux Émirats pour dirigeants, familles et personnalités : évaluation des risques, officiers expérimentés, sécurité résidentielle et événementielle."
+    },
+  
+    "security-driver": {
+      "lines": ["L’élégance d’un chauffeur,", "la formation d’un spécialiste."],
+      "lead": "Des chauffeurs qui allient les manières du service à une formation avancée en sécurité, pour ceux qui exigent à la fois confort et protection sur la route.",
+      "statement": "Le confort à chaque trajet, et un plan pour chaque itinéraire.",
+      "body": [
+        "Les chauffeurs de sécurité sont formés à la conduite d’évasion, défensive et en convoi. Avant chaque trajet, ils étudient les itinéraires principaux et de repli et restent en contact avec votre coordinateur tout au long du parcours.",
+        "Les véhicules et la tenue sont choisis pour ne pas attirer l’attention. Des berlines et SUV blindés sont disponibles sur demande."
+      ],
+      "features": [
+        { "title": "Conduite avancée", "text": "Formés aux techniques de conduite d’évasion, défensive et en convoi." },
+        { "title": "Véhicules blindés", "text": "Berlines et SUV blindés disponibles sur demande." },
+        { "title": "Préparation des itinéraires", "text": "Itinéraires principaux et de repli vérifiés avant chaque trajet." },
+        { "title": "Discrétion absolue", "text": "Véhicules et tenue choisis pour ne pas attirer l’attention." }
+      ],
+      "faq": [
+        { "q": "Quelle différence entre un chauffeur de sécurité et un chauffeur ?", "a": "Tous deux offrent le même service et la même discrétion. Le chauffeur de sécurité y ajoute une formation à la conduite avancée, la préparation des itinéraires et le discernement pour réagir si la situation change." },
+        { "q": "Ai-je besoin d’un véhicule blindé ?", "a": "Pas toujours. Nous vous conseillons selon votre profil et votre programme, et proposons des options blindées lorsque le risque le justifie." },
+        { "q": "Un chauffeur de sécurité peut-il travailler avec une équipe de protection ?", "a": "Oui. Il est formé pour travailler aux côtés des officiers de protection rapprochée, comme une seule équipe coordonnée." }
+      ],
+      "seo": "Chauffeurs de sécurité à Dubaï et Abou Dhabi formés à la conduite défensive et d’évasion, avec préparation des itinéraires et véhicules blindés sur demande."
+    },
+  
+    "vip-airport": {
+      "lines": ["Du trottoir à la cabine,", "sans file d’attente."],
+      "lead": "Un accueil à la porte de l’avion ou devant le terminal, un passage accéléré aux formalités, un salon privé et vos bagages pris en charge.",
+      "statement": "L’aéroport devient quelques minutes paisibles entre la voiture et la cabine.",
+      "body": [
+        "À l’arrivée, un hôte personnel vous accueille à la porte ou au pied de l’avion et vous accompagne aux contrôles d’immigration et de sécurité accélérés, lorsque l’aéroport le permet. Votre chauffeur vous attend à la sortie.",
+        "Au départ, nous vous accueillons à la voiture, nous occupons de l’enregistrement et des bagages, et vous conduisons dans un salon privé jusqu’à l’embarquement."
+      ],
+      "features": [
+        { "title": "Accueil personnalisé", "text": "Un hôte dédié à l’arrivée comme au départ, à la porte ou à la voiture." },
+        { "title": "Files prioritaires", "text": "Immigration et contrôle de sécurité accélérés lorsque l’aéroport le permet." },
+        { "title": "Salons privés", "text": "Des suites calmes, à l’écart du terminal principal, pendant l’attente." },
+        { "title": "Bagages pris en charge", "text": "Porteurs et livraison des bagages directement à votre résidence." }
+      ],
+      "faq": [
+        { "q": "Quels aéroports couvrez-vous ?", "a": "Dubaï, Dubai World Central et Abou Dhabi, ainsi que les grands aéroports du monde entier grâce à nos partenaires." },
+        { "q": "Le coupe-file est-il disponible pour tous les vols ?", "a": "Cela dépend de l’aéroport et du terminal. Nous vous confirmons précisément ce qui est disponible lors de la réservation." },
+        { "q": "Pouvez-vous accueillir des invités qui voyagent sans moi ?", "a": "Oui. De nombreux clients réservent ce service pour des proches, des invités ou des collaborateurs." }
+      ],
+      "seo": "Accueil VIP à l’aéroport de Dubaï et d’Abou Dhabi : coupe-file, salons privés, porteurs et chauffeurs, du trottoir à la cabine."
+    },
+  
+    "yacht": {
+      "lines": ["Tout ce qui entoure", "le yacht, pris en charge."],
+      "lead": "Nous gérons tout ce qui entoure le yacht : arrivées des invités, rotations d’équipage, avitaillement et excursions à terre, dans le Golfe comme en Méditerranée.",
+      "statement": "Le yacht est la destination. Nous nous occupons de toutes les façons d’y monter et d’en descendre.",
+      "body": [
+        "Pour les affrètements, nous vous aidons à choisir le yacht à moteur ou le voilier adapté à vos invités et à votre itinéraire. Pour les propriétaires et les capitaines, nous gérons les vols, visas, transferts et hôtels de l’équipage lors des rotations.",
+        "À terre, nous organisons les arrivées à l’aéroport selon le programme, les annexes et voitures à chaque escale, ainsi que les tables, beach clubs et visites privées en chemin."
+      ],
+      "features": [
+        { "title": "Affrètement", "text": "Yachts à moteur et voiliers adaptés à vos invités et à votre itinéraire." },
+        { "title": "Logistique d’équipage", "text": "Vols, visas, transferts et hôtels pour les rotations d’équipage." },
+        { "title": "Arrivée des invités", "text": "Accueil à l’aéroport, annexes et transferts calés sur le programme." },
+        { "title": "Programmes à terre", "text": "Tables, beach clubs et visites privées à chaque escale." }
+      ],
+      "faq": [
+        { "q": "Travaillez-vous avec les propriétaires et les capitaines ?", "a": "Oui. Nous accompagnons propriétaires, capitaines et sociétés de gestion pour les déplacements d’équipage et la logistique des invités." },
+        { "q": "Où intervenez-vous ?", "a": "Dans le Golfe et dans toute la Méditerranée, avec des partenaires dans d’autres zones de croisière." },
+        { "q": "Pouvez-vous organiser l’affrètement lui-même ?", "a": "Nous vous aidons à choisir et à réserver auprès de partenaires d’affrètement de confiance, puis gérons tout ce qui l’entoure." }
+      ],
+      "seo": "Gestion de voyages en yacht depuis les Émirats : affrètement, déplacements d’équipage, arrivées des invités et programmes à terre dans le Golfe et en Méditerranée."
+    },
+  
+    "business-travel": {
+      "lines": ["Le voyage d’affaires,", "géré de bout en bout."],
+      "lead": "Un service voyages dédié aux équipes de direction, délégations et roadshows : vols, hôtels, transport au sol et lieux de réunion réunis dans un seul programme.",
+      "statement": "Un seul programme, un seul service, un seul numéro, où que se tienne la réunion.",
+      "body": [
+        "Nous concevons des programmes multi-villes pour les conseils d’administration, les ministères et les roadshows investisseurs, en conciliant agenda, confort et budget. Chaque détail figure dans un seul itinéraire que votre équipe peut suivre.",
+        "Le devoir de protection est intégré, avec suivi en direct, notes de risque et ligne joignable 24 h/24. Les directions financières reçoivent des factures consolidées et des rapports de dépenses clairs."
+      ],
+      "features": [
+        { "title": "Organisation de délégations", "text": "Programmes multi-villes pour conseils d’administration, ministères et roadshows investisseurs." },
+        { "title": "Devoir de protection", "text": "Suivi en direct, notes de risque et ligne d’urgence 24 h/24." },
+        { "title": "Tarifs préférentiels", "text": "Tarifs négociés dans les meilleurs hôtels et salons du monde." },
+        { "title": "Reporting clair", "text": "Facturation consolidée et rapports de dépenses pour votre direction financière." }
+      ],
+      "faq": [
+        { "q": "Respectez-vous la politique voyages de l’entreprise ?", "a": "Oui. Nous suivons votre politique et votre processus de validation, et signalons toute exception avant réservation." },
+        { "q": "Pouvez-vous gérer de grandes délégations ?", "a": "Oui, y compris vols de groupe, blocs de chambres, transport au sol et lieux de réunion." },
+        { "q": "Comment sommes-nous facturés ?", "a": "Généralement chaque mois, avec une facture consolidée et un rapport par voyageur et par centre de coûts." }
+      ],
+      "seo": "Gestion des voyages d’affaires aux Émirats : un service dédié aux dirigeants, délégations et roadshows, avec devoir de protection et reporting consolidé."
+    },
+  
+    "events": {
+      "lines": ["Chaque invité arrive", "comme l’hôte l’a voulu."],
+      "lead": "La logistique des invités pour sommets, mariages, week-ends de course, foires d’art et soirées dans le désert, de la première arrivée à la dernière voiture du retour.",
+      "statement": "Derrière chaque réception sans effort se cache un plan pour chaque invité.",
+      "body": [
+        "Nous organisons le transport et l’accueil autour de votre liste d’invités : arrivées à l’aéroport, transferts vers les hôtels, flottes le jour J et horaires qui font avancer l’ensemble.",
+        "Des sommets d’affaires et journées investisseurs aux mariages, week-ends de course et soirées dans les dunes, un seul coordinateur supervise chaque déplacement."
+      ],
+      "features": [
+        { "title": "Événements d’affaires", "text": "Conférences, sommets et journées investisseurs avec transport des délégués." },
+        { "title": "Mariages et célébrations", "text": "Flottes, arrivées et accueil des invités pour les grandes occasions familiales." },
+        { "title": "Sport et culture", "text": "Week-ends de course, golf, foires d’art, salons nautiques et concerts." },
+        { "title": "Soirées dans le désert", "text": "Camps privés, dîners dans les dunes et nuits sous les étoiles." }
+      ],
+      "faq": [
+        { "q": "Combien de temps à l’avance faut-il commencer ?", "a": "Pour un grand événement, quelques mois à l’avance est idéal. Les occasions plus intimes peuvent s’organiser en quelques jours." },
+        { "q": "Pouvez-vous travailler avec notre organisateur d’événements ?", "a": "Oui. Nous travaillons souvent aux côtés des organisateurs et des lieux, en prenant en charge la logistique des invités." },
+        { "q": "Fournissez-vous des coordinateurs sur place ?", "a": "Oui. Des coordinateurs gèrent les arrivées et les départs le jour J." }
+      ],
+      "seo": "Transport et logistique des invités aux Émirats pour sommets, mariages, week-ends de course, foires d’art et soirées dans le désert."
+    },
+  
+    "lifestyle-concierge": {
+      "lines": ["La table, l’accès,", "l’impossible."],
+      "lead": "Un lifestyle manager personnel joignable sur WhatsApp à toute heure, pour les réservations, les accès privés, les cadeaux et les demandes qui n’entrent dans aucune case.",
+      "statement": "Demandez ce que vous désirez. Nous trouverons le chemin.",
+      "body": [
+        "Votre lifestyle manager apprend à connaître vos préférences et répond à toutes vos demandes, de la table de ce soir à une visite privée ou un cadeau qui doit arriver demain.",
+        "Derrière lui, un réseau de restaurants, de lieux, de maisons et de spécialistes dans le Golfe, en Europe et au-delà."
+      ],
+      "features": [
+        { "title": "Restaurants et nuits", "text": "Les tables les plus convoitées de Dubaï, Paris et Londres." },
+        { "title": "Accès exclusifs", "text": "Spectacles complets, visites privées, fashion weeks et clubs privés." },
+        { "title": "Cadeaux et shopping", "text": "Personal shoppers, pièces rares et cadeaux trouvés et livrés." },
+        { "title": "Résidences", "text": "Location de villas, personnel de maison et recherche immobilière." }
+      ],
+      "faq": [
+        { "q": "Comment faire une demande ?", "a": "Écrivez à votre lifestyle manager sur WhatsApp, appelez-le ou envoyez un e-mail, comme vous le préférez." },
+        { "q": "La conciergerie est-elle accessible sans adhésion ?", "a": "Des demandes ponctuelles sont possibles. Les membres bénéficient d’un traitement prioritaire et d’un manager dédié." },
+        { "q": "Y a-t-il des demandes que vous refusez ?", "a": "Seulement celles qui sont illégales ou dangereuses. Pour tout le reste, nous essaierons." }
+      ],
+      "seo": "Conciergerie de luxe à Dubaï : réservations de restaurants, accès exclusifs, cadeaux et résidences, avec un lifestyle manager personnel sur WhatsApp."
+    }
+  }

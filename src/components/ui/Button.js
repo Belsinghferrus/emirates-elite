@@ -9,16 +9,29 @@ const VARIANTS = {
 };
 
 export default function Button({ href, children, variant = "light", arrow = true, className = "", ...rest }) {
-  return (
-    <Link
-      href={href}
-      className={`group inline-flex min-h-12 items-center justify-center gap-3 whitespace-nowrap px-7 text-[0.9375rem] font-normal transition-colors duration-300 ${VARIANTS[variant]} ${className}`}
-      {...rest}
-    >
+  const cls = `group inline-flex min-h-12 items-center justify-center gap-3 whitespace-nowrap px-7 text-[0.9375rem] font-normal transition-colors duration-300 ${VARIANTS[variant]} ${className}`;
+  const inner = (
+    <>
       {children}
       {arrow && (
         <ArrowIcon className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1 rtl:group-hover:-translate-x-1" />
       )}
+    </>
+  );
+
+  // Same-page anchors and external links use a plain <a>
+  if (href.startsWith("#") || /^(https?:|mailto:|tel:)/.test(href)) {
+    const external = href.startsWith("http");
+    return (
+      <a href={href} className={cls} {...(external ? { rel: "noopener" } : {})} {...rest}>
+        {inner}
+      </a>
+    );
+  }
+
+  return (
+    <Link href={href} className={cls} {...rest}>
+      {inner}
     </Link>
   );
 }

@@ -1,0 +1,16 @@
+{
+    "ServicesIndex": {
+      "meta": {
+        "title": "Services",
+        "description": "Chauffeurs, jets privés, hélicoptères, protection rapprochée, aéroport VIP, yachts, voyages d’affaires, événements et conciergerie par Emirates Elite."
+      },
+      "hero": {
+        "kicker": "Services",
+        "lines": ["Dix services.", "Une seule équipe."],
+        "sub": "Tout ce que nous organisons, sur terre, dans les airs et en mer, pris en charge par les mêmes coordinateurs et avec la même exigence."
+      },
+      "all": "Tous",
+      "filterLabel": "Filtrer les services",
+      "count": "{count, plural, one {# service} other {# services}}"
+    }
+  }

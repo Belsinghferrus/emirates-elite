@@ -1,0 +1,67 @@
+{
+    "MembershipPage": {
+      "meta": {
+        "title": "Membership",
+        "description": "Private and Corporate membership with Emirates Elite: a dedicated manager, priority on vehicles and aircraft, preferred rates and duty-of-care reporting."
+      },
+      "hero": {
+        "kicker": "Membership",
+        "lines": ["One trusted team,", "for every part of life."],
+        "sub": "Two ways to work with us, both built on a single relationship: a team that knows your preferences and is ready at any hour.",
+        "cta": "Enquire about membership"
+      },
+      "tiers": {
+        "kicker": "Choose your membership",
+        "title": "Private or Corporate.",
+        "private": {
+          "title": "Private",
+          "for": "For individuals and families",
+          "text": "One trusted team for travel, protection and lifestyle, with a dedicated manager who knows your family and your preferences."
+        },
+        "corporate": {
+          "title": "Corporate",
+          "for": "For companies and family offices",
+          "text": "A travel desk for leadership teams, delegations and guests, with consolidated invoicing and duty-of-care reporting."
+        },
+        "rows": [
+          { "label": "Dedicated manager on WhatsApp, day or night", "private": true, "corporate": true },
+          { "label": "Priority on vehicles and aircraft", "private": true, "corporate": true },
+          { "label": "Preferred rates at partner hotels", "private": true, "corporate": true },
+          { "label": "Lifestyle concierge requests", "private": true, "corporate": false },
+          { "label": "Family and household services", "private": true, "corporate": false },
+          { "label": "Travel desk for teams and delegations", "private": false, "corporate": true },
+          { "label": "Consolidated monthly invoicing", "private": false, "corporate": true },
+          { "label": "Duty-of-care reporting", "private": false, "corporate": true }
+        ],
+        "labels": {
+          "feature": "What’s included",
+          "caption": "Comparison of Private and Corporate membership",
+          "included": "Included",
+          "notIncluded": "Not included",
+          "enquire": "Enquire"
+        }
+      },
+      "benefits": {
+        "kicker": "Member benefits",
+        "title": "What membership brings.",
+        "items": [
+          { "title": "Priority access", "text": "First call on vehicles, aircraft and our most requested chauffeurs." },
+          { "title": "One relationship", "text": "A manager who knows your family, your team and your preferences." },
+          { "title": "Preferred rates", "text": "Negotiated rates with hotels, lounges and partners worldwide." },
+          { "title": "Faster answers", "text": "Requests acknowledged in minutes, not hours." },
+          { "title": "Discretion as standard", "text": "Signed confidentiality for every member." },
+          { "title": "Global reach", "text": "The same standard in the Gulf, Europe and beyond." }
+        ]
+      },
+      "faq": {
+        "kicker": "Questions",
+        "title": "About membership",
+        "items": [
+          { "q": "Is there a membership fee?", "a": "Membership is priced according to the services and level of support you need. We share a clear proposal after a short conversation." },
+          { "q": "Can I use your services without membership?", "a": "Yes. Members receive priority, a dedicated manager and preferred rates." },
+          { "q": "Can membership cover my family or team?", "a": "Private membership can include family members. Corporate membership covers named travellers and teams." },
+          { "q": "How do I join?", "a": "Send an enquiry or request a call. We will arrange a short conversation to understand your needs." }
+        ]
+      }
+    }
+  }

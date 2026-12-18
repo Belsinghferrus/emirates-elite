@@ -28,4 +28,21 @@ export const MEDIA = {
   membership: { private: ph("Private membership"), corporate: ph("Corporate membership") },
   contact: ph("Rear cabin, city lights"),
   closing: ph("Jet on runway at golden hour"),
+
+
+  story: {
+    hero: ph("Story: wide cinematic, city at dusk from above"),
+    chapter: ph("Story: team briefing / coordinator at work"),
+    standards: ph("Story: chauffeur in training, full-bleed"),
+  },
+  membershipHero: ph("Membership: private lounge interior, portrait"),
 };
+
+
+// Three gallery images per service. Add real ones under MEDIA.serviceGallery[slug] when available.
+export const serviceGallery = (slug) =>
+    MEDIA.serviceGallery?.[slug] ?? [
+      ph("Service detail: wide shot"),
+      ph("Service detail: close-up"),
+      ph("Service detail: interior"),
+    ];

@@ -1,0 +1,61 @@
+{
+    "Story": {
+      "meta": {
+        "title": "Our story",
+        "description": "Emirates Elite is a private travel and lifestyle house rooted in the Emirates, bringing chauffeurs, aviation, protection and concierge under one roof."
+      },
+      "hero": {
+        "kicker": "Our story",
+        "lines": ["A private travel house,", "rooted in the Emirates."],
+        "sub": "Emirates Elite was founded on a simple belief: the people who move the region forward deserve a travel partner as discreet and capable as they are."
+      },
+      "chapters": [
+        {
+          "kicker": "Where we began",
+          "title": "A handful of clients, and a promise.",
+          "body": [
+            "We started with chauffeurs and a small circle of clients in Dubai who needed more than a car: someone who would think ahead, keep a confidence and be there at any hour.",
+            "That promise still shapes everything we do. Every service we have added since has had to meet the same standard."
+          ]
+        },
+        {
+          "kicker": "What we built",
+          "title": "One roof, one call.",
+          "body": [
+            "Today aviation, yachts, protection and lifestyle concierge sit alongside our chauffeurs, so a single call covers the whole journey.",
+            "Behind each request is a coordinator who sees the full picture, from the first car to the final landing, and a network of partners we have vetted ourselves."
+          ]
+        },
+        {
+          "kicker": "How we work",
+          "title": "Anticipate, then step back.",
+          "body": [
+            "Our team brings together hospitality professionals, former aviation staff and protection specialists. Many speak three languages.",
+            "They share one instinct: anticipate what you will need, take care of it, and step quietly into the background."
+          ]
+        }
+      ],
+      "quote": {
+        "text": "We measure success by how little our clients have to think about the journey.",
+        "by": "Emirates Elite"
+      },
+      "values": {
+        "kicker": "What we stand for",
+        "title": "Four principles, every journey.",
+        "items": [
+          { "title": "Discretion", "text": "What we see and hear stays with us." },
+          { "title": "Precision", "text": "Timings kept to the minute, plans checked twice." },
+          { "title": "Hospitality", "text": "The warmth of the Gulf in every gesture." },
+          { "title": "Readiness", "text": "A team on call at any hour, for any change." }
+        ]
+      },
+      "standards": {
+        "kicker": "The Elite standard",
+        "title": "Trained before the first assignment.",
+        "text": "Every chauffeur, coordinator and protection officer completes our in-house training standard before working with clients.",
+        "items": ["Protocol and royal etiquette", "Defensive and evasive driving", "First aid and emergency response", "Languages and cultural fluency"]
+      },
+      "closing": "Arrive composed, wherever the day takes you.",
+      "draft": "Draft copy, to be reviewed with the client."
+    }
+  }

@@ -211,62 +211,85 @@
             ]
         },
         "membership": {
-  "kicker": "Membership",
-  "title": "From the everyday to the extraordinary, one trusted team.",
-  "cta": "Explore membership",
-  "tileCta": "Discover",
-  "private": {
-    "title": "Private",
-    "text": "For individuals and families who want one trusted team for travel, protection and lifestyle.",
-    "points": ["A dedicated lifestyle manager", "Priority on vehicles and aircraft", "Preferred rates at partner hotels", "Requests by WhatsApp, day or night"]
-  },
-  "corporate": {
-    "title": "Corporate",
-    "text": "For companies, family offices and government delegations.",
-    "points": ["Account manager and travel desk", "Consolidated monthly invoicing", "Duty-of-care reporting", "Event and delegation logistics"]
-  }
-},
-"journal": { "kicker": "Journal", "title": "Stories and guides", "viewAll": "View all" },
-"closing": { "title": "The standard of private travel, set in the Emirates." }
+            "kicker": "Membership",
+            "title": "From the everyday to the extraordinary, one trusted team.",
+            "cta": "Explore membership",
+            "tileCta": "Discover",
+            "private": {
+                "title": "Private",
+                "text": "For individuals and families who want one trusted team for travel, protection and lifestyle.",
+                "points": [
+                    "A dedicated lifestyle manager",
+                    "Priority on vehicles and aircraft",
+                    "Preferred rates at partner hotels",
+                    "Requests by WhatsApp, day or night"
+                ]
+            },
+            "corporate": {
+                "title": "Corporate",
+                "text": "For companies, family offices and government delegations.",
+                "points": [
+                    "Account manager and travel desk",
+                    "Consolidated monthly invoicing",
+                    "Duty-of-care reporting",
+                    "Event and delegation logistics"
+                ]
+            }
+        },
+        "journal": {
+            "kicker": "Journal",
+            "title": "Stories and guides",
+            "viewAll": "View all"
+        },
+        "closing": {
+            "title": "The standard of private travel, set in the Emirates."
+        }
     },
-
     "ContactBlock": {
-  "kicker": "Speak to our team",
-  "title": "Tell us where you need to be.",
-  "promise": "Ask a question or request a quote, without obligation. A member of our team replies within one hour, day or night.",
-  "phone": "Phone",
-  "email": "Email",
-  "hours": "Availability",
-  "hoursValue": "24 hours, 7 days",
-  "whatsapp": "Message us on WhatsApp",
-  "sample": "Sample contact details, to be replaced before launch."
-},
-"Form": {
-  "service": "Service",
-  "servicePlaceholder": "Select a service",
-  "name": "Full name",
-  "phone": "Phone",
-  "email": "Email",
-  "location": "City or location of service",
-  "message": "How can we help?",
-  "submit": "Send request",
-  "sending": "Sending…",
-  "privacy": "By sending this form you agree to our privacy policy.",
-  "successTitle": "Thank you.",
-  "successText": "A member of our team will be in touch within the hour.",
-  "again": "Send another request",
-  "extra": { "membership": "Membership", "careers": "Careers", "other": "Other" },
-  "errors": {
-    "required": "Please fill in this field.",
-    "email": "Please enter a valid email address.",
-    "phone": "Please enter a valid phone number, e.g. +971 50 123 4567.",
-    "failed": "Something went wrong. Please try again or message us on WhatsApp."
-  }
-},
-"Journal": {
-  "categories": { "stories": "Stories", "guides": "Guides", "news": "News" },
-  "sample": "Sample articles, to be replaced with the client’s own."
-},
+        "kicker": "Speak to our team",
+        "title": "Tell us where you need to be.",
+        "promise": "Ask a question or request a quote, without obligation. A member of our team replies within one hour, day or night.",
+        "phone": "Phone",
+        "email": "Email",
+        "hours": "Availability",
+        "hoursValue": "24 hours, 7 days",
+        "whatsapp": "Message us on WhatsApp",
+        "sample": "Sample contact details, to be replaced before launch."
+    },
+    "Form": {
+        "service": "Service",
+        "servicePlaceholder": "Select a service",
+        "name": "Full name",
+        "phone": "Phone",
+        "email": "Email",
+        "location": "City or location of service",
+        "message": "How can we help?",
+        "submit": "Send request",
+        "sending": "Sending…",
+        "privacy": "By sending this form you agree to our privacy policy.",
+        "successTitle": "Thank you.",
+        "successText": "A member of our team will be in touch within the hour.",
+        "again": "Send another request",
+        "extra": {
+            "membership": "Membership",
+            "careers": "Careers",
+            "other": "Other"
+        },
+        "errors": {
+            "required": "Please fill in this field.",
+            "email": "Please enter a valid email address.",
+            "phone": "Please enter a valid phone number, e.g. +971 50 123 4567.",
+            "failed": "Something went wrong. Please try again or message us on WhatsApp."
+        }
+    },
+    "Journal": {
+        "categories": {
+            "stories": "Stories",
+            "guides": "Guides",
+            "news": "News"
+        },
+        "sample": "Sample articles, to be replaced with the client’s own."
+    },
     "Footer": {
         "tagline": "The standard of private travel, set in the Emirates.",
         "about": "About",
@@ -281,5 +304,15 @@
         "title": "This page has moved on.",
         "text": "The page you were looking for doesn’t exist or is no longer available.",
         "back": "Back to home"
+    },
+    "ServicePage": {
+        "home": "Home",
+        "includedKicker": "The service",
+        "included": "What’s included",
+        "faqKicker": "Questions",
+        "faq": "Good to know",
+        "relatedKicker": "Explore",
+        "related": "Related services",
+        "whatsapp": "WhatsApp us"
     }
 }

@@ -1,0 +1,221 @@
+{
+    "chauffeur-service": {
+      "lines": ["Chauffeur service,", "quietly exceptional."],
+      "lead": "Vetted, multilingual chauffeurs and a fleet of current-model saloons, SUVs and vans, for a single transfer or a full week of meetings across the Emirates.",
+      "statement": "The car arrives early, the driver knows the route, and the conversation stays in the car.",
+      "body": [
+        "Every chauffeur is background-checked, trained in defensive driving and protocol, and briefed before each assignment. Your coordinator tracks flights and schedules in real time, so changes are handled before you notice them.",
+        "Book a single transfer, a day at your disposal, or a dedicated chauffeur for the season. The fleet is chosen for the occasion: executive saloons, armoured SUVs, people carriers and classic cars for weddings and events."
+      ],
+      "features": [
+        { "title": "Vetted chauffeurs", "text": "Background-checked, trained in defensive driving and protocol, fluent in Arabic and English." },
+        { "title": "A fleet for every brief", "text": "Executive saloons, armoured SUVs, people carriers and classic cars for occasions." },
+        { "title": "Hourly or dedicated", "text": "By the transfer, by the day, or a chauffeur assigned to you for the season." },
+        { "title": "One point of contact", "text": "A coordinator tracks your flights, adjusts timings and briefs your driver in real time." }
+      ],
+      "faq": [
+        { "q": "How far in advance should I book?", "a": "In Dubai and Abu Dhabi we can usually arrange a car within a few hours. For events, peak season and armoured vehicles, a few days’ notice is best." },
+        { "q": "Can I have the same chauffeur each time?", "a": "Yes. Regular clients can have a dedicated chauffeur who learns their preferences, routes and schedule." },
+        { "q": "Do you operate outside the UAE?", "a": "We arrange chauffeurs across the GCC and, through trusted partners, in Europe and beyond, coordinated by the same team." }
+      ],
+      "seo": "Discreet chauffeur service in Dubai, Abu Dhabi and across the UAE: vetted multilingual chauffeurs, executive saloons and armoured SUVs, by the hour or dedicated."
+    },
+  
+    "private-jet": {
+      "lines": ["Private aviation,", "arranged in hours."],
+      "lead": "From a short hop to Riyadh to a non-stop flight to London, we source the right aircraft from trusted operators and handle every detail on the ground.",
+      "statement": "The right aircraft, the right crew, and a car waiting at the steps.",
+      "body": [
+        "We are not tied to a single fleet. For each trip we compare aircraft from vetted operators on range, cabin, availability and price, then present a short, clear recommendation.",
+        "Once you confirm, we take care of everything around the flight: catering and cabin preferences, private terminal handling, and chauffeurs at both ends, so the journey feels like one continuous service."
+      ],
+      "features": [
+        { "title": "Global aircraft sourcing", "text": "Vetted operators and aircraft, from light jets to VIP airliners." },
+        { "title": "Empty-leg opportunities", "text": "We watch repositioning flights to offer quiet savings when timing allows." },
+        { "title": "Catering and cabin", "text": "Menus, florals, amenities and cabin crew set to your preferences." },
+        { "title": "Seamless connections", "text": "A chauffeur at the steps on departure and arrival, with private terminal handling." }
+      ],
+      "faq": [
+        { "q": "How quickly can a jet be arranged?", "a": "Depending on route and aircraft availability, often within a few hours. We confirm realistic timings with you before anything is booked." },
+        { "q": "What are empty legs?", "a": "Flights where an aircraft repositions without passengers. When one matches your route and timing, it can cost significantly less." },
+        { "q": "Can you handle group and family travel?", "a": "Yes, from couples to large delegations, including pets, special luggage and dietary requirements." }
+      ],
+      "seo": "Private jet charter from Dubai and Abu Dhabi: light to long-range aircraft from vetted operators, empty legs, private terminal handling and chauffeurs at both ends."
+    },
+  
+    "helicopter": {
+      "lines": ["Above the traffic,", "on your schedule."],
+      "lead": "Scenic flights over the coastline, transfers between Dubai and Abu Dhabi in under an hour, or direct access to remote desert retreats.",
+      "statement": "When the road takes too long, the sky is simply the better route.",
+      "body": [
+        "Helicopters turn a long drive into a short, beautiful flight. We arrange point-to-point transfers between helipads, airports, hotels and private estates, timed to the rest of your day.",
+        "For occasions, we plan scenic routes over the skyline, the islands and the dunes, and coordinate landings for race weekends, weddings and private gatherings."
+      ],
+      "features": [
+        { "title": "Point-to-point transfers", "text": "Between helipads, airports, hotels and private estates." },
+        { "title": "Scenic flights", "text": "Private routes over the skyline, the islands and the dunes at golden hour." },
+        { "title": "Event arrivals", "text": "Landings coordinated for race weekends, weddings and private gatherings." },
+        { "title": "Safety first", "text": "Twin-engine aircraft and experienced pilots from approved operators." }
+      ],
+      "faq": [
+        { "q": "How many passengers can travel?", "a": "Most aircraft we use seat between four and seven passengers, depending on luggage and route." },
+        { "q": "What happens if the weather changes?", "a": "Safety comes first. If a flight cannot go ahead, we rearrange the transfer by road or reschedule at no extra effort on your part." },
+        { "q": "Can a helicopter land at my villa or hotel?", "a": "Where a licensed landing site exists, yes. We check permissions and arrange the details." }
+      ],
+      "seo": "Helicopter charter in the UAE: Dubai–Abu Dhabi transfers, scenic flights over the coast and desert, and event arrivals with experienced pilots."
+    },
+  
+    "close-protection": {
+      "lines": ["Protection that is", "present, and unseen."],
+      "lead": "Close protection officers for principals, families and public figures, planned with advance route reconnaissance and a threat assessment for every assignment.",
+      "statement": "The best protection is the kind no one else notices.",
+      "body": [
+        "Every assignment begins with a risk assessment of venues, routes and schedules. From that, we build a protection plan sized to the situation, from a single officer to a coordinated team.",
+        "Our officers combine experience with discretion. They work closely with your chauffeur and coordinator so that security is part of the journey, not an interruption to it."
+      ],
+      "features": [
+        { "title": "Threat assessment", "text": "A risk review of venues, routes and schedules before every assignment." },
+        { "title": "Experienced officers", "text": "Many with military, police or diplomatic protection backgrounds." },
+        { "title": "Family protection", "text": "Discreet cover for children, residences and household staff." },
+        { "title": "Event security", "text": "Protection teams for galas, launches and private celebrations." }
+      ],
+      "faq": [
+        { "q": "How do you decide on the size of a team?", "a": "From the risk assessment: the profile of the principal, the venues, the routes and the schedule. We recommend the smallest team that covers the risk properly." },
+        { "q": "Can protection be arranged at short notice?", "a": "Often, yes. A short briefing call lets us start planning immediately." },
+        { "q": "Will officers travel with us abroad?", "a": "Yes, subject to local regulations. Where needed, we work with vetted partners in the destination." }
+      ],
+      "seo": "Close protection in Dubai and the UAE for executives, families and public figures: risk assessments, experienced officers, residential and event security."
+    },
+  
+    "security-driver": {
+      "lines": ["The polish of a chauffeur,", "the training of a specialist."],
+      "lead": "Drivers who combine the manners of a chauffeur with advanced security training, for principals who need both comfort and protection on the road.",
+      "statement": "Comfort on every journey, and a plan for every route.",
+      "body": [
+        "Security drivers are trained in evasive, defensive and convoy driving. Before each journey they review primary and alternate routes and stay in contact with your coordinator throughout.",
+        "Vehicles and dress code are chosen to draw no attention. Armoured saloons and SUVs are available on request."
+      ],
+      "features": [
+        { "title": "Advanced driving", "text": "Trained in evasive, defensive and convoy driving techniques." },
+        { "title": "Armoured vehicles", "text": "Armoured saloons and SUVs available on request." },
+        { "title": "Route planning", "text": "Primary and alternate routes reviewed before each journey." },
+        { "title": "Low profile", "text": "Vehicles and dress code chosen to draw no attention." }
+      ],
+      "faq": [
+        { "q": "How is a security driver different from a chauffeur?", "a": "Both offer the same service and discretion. A security driver adds advanced driving training, route planning and the judgement to act if a situation changes." },
+        { "q": "Do I need an armoured vehicle?", "a": "Not always. We advise based on your profile and itinerary, and offer armoured options when the risk justifies it." },
+        { "q": "Can a security driver work with a protection team?", "a": "Yes. They are trained to work alongside close protection officers as one coordinated team." }
+      ],
+      "seo": "Security drivers in Dubai and Abu Dhabi trained in defensive and evasive driving, with route planning and armoured vehicles on request."
+    },
+  
+    "vip-airport": {
+      "lines": ["From curb to cabin,", "without a queue."],
+      "lead": "A greeter at the aircraft door or the terminal curb, fast track through formalities, a private lounge, and your luggage taken care of.",
+      "statement": "Airports become a few calm minutes between the car and the cabin.",
+      "body": [
+        "On arrival, a personal greeter meets you at the gate or aircraft door and guides you through expedited immigration and security where the airport allows. Your chauffeur is waiting when you step outside.",
+        "On departure, we meet you at the car, handle check-in and luggage, and take you to a private lounge until it is time to board."
+      ],
+      "features": [
+        { "title": "Meet and greet", "text": "A personal greeter on arrival or departure, at the gate or at the car." },
+        { "title": "Fast-track lanes", "text": "Expedited immigration and security where the airport allows." },
+        { "title": "Private lounges", "text": "Quiet suites away from the main terminal while you wait." },
+        { "title": "Baggage handled", "text": "Porters, and luggage delivered straight to your residence." }
+      ],
+      "faq": [
+        { "q": "Which airports do you cover?", "a": "Dubai, Dubai World Central and Abu Dhabi, plus major airports worldwide through partners." },
+        { "q": "Is fast track available on every flight?", "a": "It depends on the airport and terminal. We confirm exactly what is available when you book." },
+        { "q": "Can you meet guests travelling without me?", "a": "Yes. Many clients book the service for family members, guests and colleagues." }
+      ],
+      "seo": "VIP airport meet and assist in Dubai and Abu Dhabi: fast track, private lounges, porters and chauffeurs from curb to cabin."
+    },
+  
+    "yacht": {
+      "lines": ["Everything around", "the yacht, handled."],
+      "lead": "We manage the travel around the yacht: guest arrivals, crew rotations, provisioning runs and shore excursions, in the Gulf and across the Mediterranean.",
+      "statement": "The yacht is the destination. We take care of every way on and off it.",
+      "body": [
+        "For charters, we help match motor and sailing yachts to your guest list and route. For owners and captains, we handle crew flights, visas, transfers and hotels during rotations.",
+        "Ashore, we arrange airport arrivals timed to the schedule, tenders and cars at each port, and tables, beach clubs and private visits along the way."
+      ],
+      "features": [
+        { "title": "Charter sourcing", "text": "Motor and sailing yachts matched to your guest list and route." },
+        { "title": "Crew logistics", "text": "Flights, visas, transfers and hotels for crew rotations." },
+        { "title": "Guest arrivals", "text": "Airport meet and greet, tenders and transfers timed to the schedule." },
+        { "title": "Shore programmes", "text": "Tables, beach clubs and private visits at every port of call." }
+      ],
+      "faq": [
+        { "q": "Do you work with yacht owners and captains?", "a": "Yes. We support owners, captains and management companies with crew travel and guest logistics." },
+        { "q": "Where do you operate?", "a": "In the Gulf and across the Mediterranean, with partners in other cruising grounds." },
+        { "q": "Can you arrange the charter itself?", "a": "We help you choose and book through trusted charter partners, then manage everything around it." }
+      ],
+      "seo": "Yacht travel management from the UAE: charter sourcing, crew travel, guest arrivals and shore programmes in the Gulf and the Mediterranean."
+    },
+  
+    "business-travel": {
+      "lines": ["Executive travel,", "managed end to end."],
+      "lead": "A dedicated travel desk for leadership teams, delegations and roadshows: flights, hotels, ground transport and meeting venues in one plan.",
+      "statement": "One plan, one desk, and one number to call, wherever the meeting is.",
+      "body": [
+        "We build multi-city programmes for boards, ministries and investor roadshows, balancing schedules, comfort and budgets. Every detail sits in one itinerary your team can follow.",
+        "Duty of care is built in, with live tracking, risk briefings and a 24-hour line. Finance teams receive consolidated invoices and clear spend reports."
+      ],
+      "features": [
+        { "title": "Delegation planning", "text": "Multi-city programmes for boards, ministries and investor roadshows." },
+        { "title": "Duty of care", "text": "Live tracking, risk briefings and a 24-hour emergency line." },
+        { "title": "Preferred rates", "text": "Negotiated rates at leading hotels and lounges worldwide." },
+        { "title": "Clear reporting", "text": "Consolidated invoicing and spend reports for your finance team." }
+      ],
+      "faq": [
+        { "q": "Do you work with a company travel policy?", "a": "Yes. We follow your policy and approval process, and flag exceptions before booking." },
+        { "q": "Can you handle large delegations?", "a": "Yes, including group flights, hotel blocks, ground transport and meeting venues." },
+        { "q": "How are we invoiced?", "a": "Usually monthly, with one consolidated invoice and a report by traveller and cost centre." }
+      ],
+      "seo": "Business travel management in the UAE: a dedicated desk for executives, delegations and roadshows with duty of care and consolidated reporting."
+    },
+  
+    "events": {
+      "lines": ["Every guest arrives", "as the host intended."],
+      "lead": "Guest logistics for summits, weddings, race weekends, art fairs and desert gatherings, from the first arrival to the last car home.",
+      "statement": "Behind every effortless occasion is a plan for every guest.",
+      "body": [
+        "We plan transport and hospitality around your guest list: airport arrivals, hotel transfers, fleets on the day, and the timings that keep everything moving.",
+        "From business summits and investor days to weddings, race weekends and evenings in the dunes, one coordinator oversees every movement."
+      ],
+      "features": [
+        { "title": "Business events", "text": "Conferences, summits and investor days with delegate transport." },
+        { "title": "Weddings and celebrations", "text": "Fleets, arrivals and guest hospitality for family occasions." },
+        { "title": "Sports and culture", "text": "Race weekends, golf, art fairs, boat shows and concerts." },
+        { "title": "Desert gatherings", "text": "Private camps, dune dinners and evenings under the stars." }
+      ],
+      "faq": [
+        { "q": "How early should we start planning?", "a": "For large events, a few months ahead is ideal. Smaller occasions can be arranged in days." },
+        { "q": "Can you work with our event planner?", "a": "Yes. We often work alongside planners and venues, handling the guest logistics." },
+        { "q": "Do you provide on-site coordinators?", "a": "Yes. Coordinators manage arrivals and departures on the day." }
+      ],
+      "seo": "Event transport and guest logistics in the UAE for summits, weddings, race weekends, art fairs and desert gatherings."
+    },
+  
+    "lifestyle-concierge": {
+      "lines": ["The table, the access,", "the impossible."],
+      "lead": "A personal lifestyle manager on WhatsApp at any hour, for reservations, private access, gifting and the requests that fit no category.",
+      "statement": "Ask for what you want. We will find the way.",
+      "body": [
+        "Your lifestyle manager learns your preferences and handles requests large and small, from tonight’s table to a private viewing or a gift that has to arrive tomorrow.",
+        "Behind them is a network of restaurants, venues, brands and specialists across the Gulf, Europe and beyond."
+      ],
+      "features": [
+        { "title": "Restaurants and nightlife", "text": "Tables at the hardest reservations in Dubai, Paris and London." },
+        { "title": "Exclusive access", "text": "Sold-out shows, private viewings, fashion weeks and members’ clubs." },
+        { "title": "Gifting and shopping", "text": "Personal shoppers, rare pieces and gifts sourced and delivered." },
+        { "title": "Residences", "text": "Villa rentals, household staff and property search." }
+      ],
+      "faq": [
+        { "q": "How do I make a request?", "a": "Message your lifestyle manager on WhatsApp, call or email. Whatever suits you." },
+        { "q": "Is concierge available without membership?", "a": "Single requests are possible. Members receive priority and a dedicated manager." },
+        { "q": "Are there requests you won’t take?", "a": "Only those that are unlawful or unsafe. Everything else, we will try." }
+      ],
+      "seo": "Luxury lifestyle concierge in Dubai: restaurant reservations, exclusive access, gifting and residences, with a personal manager on WhatsApp."
+    }
+  }

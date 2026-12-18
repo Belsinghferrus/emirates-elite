@@ -1,0 +1,67 @@
+{
+    "MembershipPage": {
+      "meta": {
+        "title": "Adhésion",
+        "description": "Adhésion Privée et Entreprise chez Emirates Elite : un manager dédié, la priorité sur les véhicules et les appareils, des tarifs préférentiels et un reporting de devoir de protection."
+      },
+      "hero": {
+        "kicker": "Adhésion",
+        "lines": ["Une seule équipe de confiance,", "pour chaque moment de la vie."],
+        "sub": "Deux façons de travailler avec nous, fondées sur une même relation : une équipe qui connaît vos préférences et se tient prête à toute heure.",
+        "cta": "Demander l’adhésion"
+      },
+      "tiers": {
+        "kicker": "Choisissez votre adhésion",
+        "title": "Privée ou Entreprise.",
+        "private": {
+          "title": "Privée",
+          "for": "Pour les particuliers et les familles",
+          "text": "Une seule équipe de confiance pour le voyage, la protection et l’art de vivre, avec un manager dédié qui connaît votre famille et vos préférences."
+        },
+        "corporate": {
+          "title": "Entreprise",
+          "for": "Pour les entreprises et les family offices",
+          "text": "Un service voyages pour les équipes de direction, les délégations et les invités, avec facturation consolidée et reporting de devoir de protection."
+        },
+        "rows": [
+          { "label": "Manager dédié sur WhatsApp, jour et nuit", "private": true, "corporate": true },
+          { "label": "Priorité sur les véhicules et les appareils", "private": true, "corporate": true },
+          { "label": "Tarifs préférentiels dans les hôtels partenaires", "private": true, "corporate": true },
+          { "label": "Demandes de conciergerie", "private": true, "corporate": false },
+          { "label": "Services pour la famille et la maison", "private": true, "corporate": false },
+          { "label": "Service voyages pour équipes et délégations", "private": false, "corporate": true },
+          { "label": "Facturation mensuelle consolidée", "private": false, "corporate": true },
+          { "label": "Reporting de devoir de protection", "private": false, "corporate": true }
+        ],
+        "labels": {
+          "feature": "Ce qui est inclus",
+          "caption": "Comparaison des adhésions Privée et Entreprise",
+          "included": "Inclus",
+          "notIncluded": "Non inclus",
+          "enquire": "Se renseigner"
+        }
+      },
+      "benefits": {
+        "kicker": "Avantages membres",
+        "title": "Ce que l’adhésion vous apporte.",
+        "items": [
+          { "title": "Accès prioritaire", "text": "La priorité sur les véhicules, les appareils et nos chauffeurs les plus demandés." },
+          { "title": "Une seule relation", "text": "Un manager qui connaît votre famille, votre équipe et vos préférences." },
+          { "title": "Tarifs préférentiels", "text": "Des tarifs négociés avec des hôtels, salons et partenaires du monde entier." },
+          { "title": "Des réponses plus rapides", "text": "Des demandes prises en compte en quelques minutes, pas en quelques heures." },
+          { "title": "La discrétion par défaut", "text": "Un accord de confidentialité signé pour chaque membre." },
+          { "title": "Une portée mondiale", "text": "La même exigence dans le Golfe, en Europe et au-delà." }
+        ]
+      },
+      "faq": {
+        "kicker": "Questions",
+        "title": "À propos de l’adhésion",
+        "items": [
+          { "q": "L’adhésion est-elle payante ?", "a": "Son prix dépend des services et du niveau d’accompagnement dont vous avez besoin. Nous vous adressons une proposition claire après un court échange." },
+          { "q": "Puis-je utiliser vos services sans adhésion ?", "a": "Oui. Les membres bénéficient de la priorité, d’un manager dédié et de tarifs préférentiels." },
+          { "q": "L’adhésion peut-elle couvrir ma famille ou mon équipe ?", "a": "L’adhésion Privée peut inclure les membres de votre famille. L’adhésion Entreprise couvre des voyageurs et des équipes désignés." },
+          { "q": "Comment adhérer ?", "a": "Envoyez une demande ou demandez à être rappelé. Nous organiserons un court échange pour comprendre vos besoins." }
+        ]
+      }
+    }
+  }

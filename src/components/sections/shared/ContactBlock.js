@@ -8,8 +8,8 @@ import Media from "@/components/ui/Media";
 import { ArrowIcon } from "@/components/ui/Icons";
 import EnquiryForm from "./EnquiryForm";
 
-export default async function ContactBlock({ id = "enquire" }) {
-  const t = await getTranslations("ContactBlock");
+export default async function ContactBlock({ id = "enquire", defaultService = "" }) {
+    const t = await getTranslations("ContactBlock");
   const tf = await getTranslations("Form");
   const ts = await getTranslations("Services");
 
@@ -57,7 +57,7 @@ export default async function ContactBlock({ id = "enquire" }) {
 
         <Reveal y={60} delay={0.15} className="col-span-4 mt-12 md:col-span-8 lg:col-span-6 lg:col-start-7 lg:mt-0">
           <div className="bg-paper p-[clamp(1.5rem,3vw,3rem)] text-ink">
-            <EnquiryForm options={options} />
+          <EnquiryForm options={options} defaultService={defaultService} />
           </div>
         </Reveal>
       </div>

@@ -193,62 +193,85 @@
             ]
         },
         "membership": {
-  "kicker": "Adhésion",
-  "title": "Du quotidien à l’extraordinaire, une seule équipe de confiance.",
-  "cta": "Découvrir l’adhésion",
-  "tileCta": "Découvrir",
-  "private": {
-    "title": "Privé",
-    "text": "Pour les particuliers et les familles qui souhaitent une seule équipe de confiance pour le voyage, la protection et l’art de vivre.",
-    "points": ["Un lifestyle manager dédié", "Priorité sur les véhicules et les appareils", "Tarifs préférentiels dans les hôtels partenaires", "Demandes par WhatsApp, jour et nuit"]
-  },
-  "corporate": {
-    "title": "Entreprise",
-    "text": "Pour les entreprises, les family offices et les délégations gouvernementales.",
-    "points": ["Chargé de compte et service voyages dédié", "Facturation mensuelle consolidée", "Rapports de devoir de protection", "Logistique d’événements et de délégations"]
-  }
-},
-"journal": { "kicker": "Journal", "title": "Récits et guides", "viewAll": "Tout voir" },
-"closing": { "title": "La référence du voyage privé, née aux Émirats." }
+            "kicker": "Adhésion",
+            "title": "Du quotidien à l’extraordinaire, une seule équipe de confiance.",
+            "cta": "Découvrir l’adhésion",
+            "tileCta": "Découvrir",
+            "private": {
+                "title": "Privé",
+                "text": "Pour les particuliers et les familles qui souhaitent une seule équipe de confiance pour le voyage, la protection et l’art de vivre.",
+                "points": [
+                    "Un lifestyle manager dédié",
+                    "Priorité sur les véhicules et les appareils",
+                    "Tarifs préférentiels dans les hôtels partenaires",
+                    "Demandes par WhatsApp, jour et nuit"
+                ]
+            },
+            "corporate": {
+                "title": "Entreprise",
+                "text": "Pour les entreprises, les family offices et les délégations gouvernementales.",
+                "points": [
+                    "Chargé de compte et service voyages dédié",
+                    "Facturation mensuelle consolidée",
+                    "Rapports de devoir de protection",
+                    "Logistique d’événements et de délégations"
+                ]
+            }
+        },
+        "journal": {
+            "kicker": "Journal",
+            "title": "Récits et guides",
+            "viewAll": "Tout voir"
+        },
+        "closing": {
+            "title": "La référence du voyage privé, née aux Émirats."
+        }
     },
-
     "ContactBlock": {
-  "kicker": "تحدّث إلى فريقنا",
-  "title": "أخبرنا أين تريد أن تكون.",
-  "promise": "اطرح سؤالاً أو اطلب عرض سعر دون أي التزام. يردّ عليك أحد أعضاء فريقنا خلال ساعة، ليلاً أو نهاراً.",
-  "phone": "الهاتف",
-  "email": "البريد الإلكتروني",
-  "hours": "التوفّر",
-  "hoursValue": "على مدار الساعة طوال أيام الأسبوع",
-  "whatsapp": "راسلنا عبر واتساب",
-  "sample": "بيانات تواصل نموذجية، تُستبدل قبل الإطلاق."
-},
-"Form": {
-  "service": "الخدمة",
-  "servicePlaceholder": "اختر خدمة",
-  "name": "الاسم الكامل",
-  "phone": "الهاتف",
-  "email": "البريد الإلكتروني",
-  "location": "المدينة أو موقع الخدمة",
-  "message": "كيف يمكننا مساعدتك؟",
-  "submit": "أرسل الطلب",
-  "sending": "جارٍ الإرسال…",
-  "privacy": "بإرسال هذا النموذج فإنك توافق على سياسة الخصوصية.",
-  "successTitle": "شكراً لك.",
-  "successText": "سيتواصل معك أحد أعضاء فريقنا خلال ساعة.",
-  "again": "إرسال طلب آخر",
-  "extra": { "membership": "العضوية", "careers": "الوظائف", "other": "أخرى" },
-  "errors": {
-    "required": "يرجى تعبئة هذا الحقل.",
-    "email": "يرجى إدخال بريد إلكتروني صحيح.",
-    "phone": "يرجى إدخال رقم هاتف صحيح، مثل +971 50 123 4567.",
-    "failed": "حدث خطأ ما. حاول مجدداً أو راسلنا عبر واتساب."
-  }
-},
-"Journal": {
-  "categories": { "stories": "حكايات", "guides": "أدلة", "news": "أخبار" },
-  "sample": "مقالات نموذجية، تُستبدل بمقالات العميل."
-},
+        "kicker": "تحدّث إلى فريقنا",
+        "title": "أخبرنا أين تريد أن تكون.",
+        "promise": "اطرح سؤالاً أو اطلب عرض سعر دون أي التزام. يردّ عليك أحد أعضاء فريقنا خلال ساعة، ليلاً أو نهاراً.",
+        "phone": "الهاتف",
+        "email": "البريد الإلكتروني",
+        "hours": "التوفّر",
+        "hoursValue": "على مدار الساعة طوال أيام الأسبوع",
+        "whatsapp": "راسلنا عبر واتساب",
+        "sample": "بيانات تواصل نموذجية، تُستبدل قبل الإطلاق."
+    },
+    "Form": {
+        "service": "الخدمة",
+        "servicePlaceholder": "اختر خدمة",
+        "name": "الاسم الكامل",
+        "phone": "الهاتف",
+        "email": "البريد الإلكتروني",
+        "location": "المدينة أو موقع الخدمة",
+        "message": "كيف يمكننا مساعدتك؟",
+        "submit": "أرسل الطلب",
+        "sending": "جارٍ الإرسال…",
+        "privacy": "بإرسال هذا النموذج فإنك توافق على سياسة الخصوصية.",
+        "successTitle": "شكراً لك.",
+        "successText": "سيتواصل معك أحد أعضاء فريقنا خلال ساعة.",
+        "again": "إرسال طلب آخر",
+        "extra": {
+            "membership": "العضوية",
+            "careers": "الوظائف",
+            "other": "أخرى"
+        },
+        "errors": {
+            "required": "يرجى تعبئة هذا الحقل.",
+            "email": "يرجى إدخال بريد إلكتروني صحيح.",
+            "phone": "يرجى إدخال رقم هاتف صحيح، مثل +971 50 123 4567.",
+            "failed": "حدث خطأ ما. حاول مجدداً أو راسلنا عبر واتساب."
+        }
+    },
+    "Journal": {
+        "categories": {
+            "stories": "حكايات",
+            "guides": "أدلة",
+            "news": "أخبار"
+        },
+        "sample": "مقالات نموذجية، تُستبدل بمقالات العميل."
+    },
     "Steps": {
         "kicker": "كيف نعمل",
         "title": "ثلاث خطوات إلى أي مكان.",
@@ -281,5 +304,15 @@
         "title": "هذه الصفحة لم تعد هنا.",
         "text": "الصفحة التي تبحث عنها غير موجودة أو لم تعد متاحة.",
         "back": "العودة إلى الرئيسية"
-    }
+    },
+    "ServicePage": {
+  "home": "الرئيسية",
+  "includedKicker": "الخدمة",
+  "included": "ما تشمله الخدمة",
+  "faqKicker": "أسئلة",
+  "faq": "معلومات مفيدة",
+  "relatedKicker": "استكشف",
+  "related": "خدمات ذات صلة",
+  "whatsapp": "راسلنا عبر واتساب"
+}
 }

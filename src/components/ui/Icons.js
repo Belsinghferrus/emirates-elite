@@ -18,3 +18,15 @@ export const PlusIcon = ({ open = false, className = "h-4 w-4" }) => (
     <path d="M8 1v14" className={`origin-center transition-transform duration-300 ${open ? "scale-y-0" : ""}`} />
   </svg>
 );
+
+export const CheckIcon = ({ className = "h-4 w-4" }) => (
+    <svg viewBox="0 0 16 16" className={className} {...base} strokeWidth={1.5}>
+      <path d="m3 8.5 3 3 7-7" />
+    </svg>
+  );
+  
+  export const DashIcon = ({ className = "h-4 w-4" }) => (
+    <svg viewBox="0 0 16 16" className={className} {...base}>
+      <path d="M4 8h8" />
+    </svg>
+  );

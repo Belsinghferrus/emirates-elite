@@ -7,12 +7,12 @@ import { ArrowIcon, ChevronIcon } from "@/components/ui/Icons";
 
 const initial = { status: "idle", errors: {}, values: {} };
 
-export default function EnquiryForm({ options = [] }) {
-  const [key, setKey] = useState(0); // remounting resets the form for "send another"
-  return <FormInner key={key} options={options} onReset={() => setKey((k) => k + 1)} />;
-}
-
-function FormInner({ options, onReset }) {
+export default function EnquiryForm({ options = [], defaultService = "" }) {
+    const [key, setKey] = useState(0);
+    return <FormInner key={key} options={options} defaultService={defaultService} onReset={() => setKey((k) => k + 1)} />;
+  }
+  
+  function FormInner({ options, defaultService, onReset }) {
   const t = useTranslations("Form");
   const locale = useLocale();
   const [state, action, pending] = useActionState(submitEnquiry, initial);
@@ -56,7 +56,7 @@ function FormInner({ options, onReset }) {
         <span className="relative block">
           <select
             name="service"
-            defaultValue={v.service || ""}
+            defaultValue={v.service || defaultService || ""}
             aria-invalid={!!err("service")}
             aria-describedby={err("service") ? "service-error" : undefined}
             className={`${input} appearance-none pe-10`}

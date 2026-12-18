@@ -1,18 +1,16 @@
-/** @type {import('next').NextConfig} */
-import { initOpenNextCloudflareForDev } from "@opennextjs/cloudflare";
 import createNextIntlPlugin from "next-intl/plugin";
+import { initOpenNextCloudflareForDev } from "@opennextjs/cloudflare";
+
 const withNextIntl = createNextIntlPlugin("./src/i18n/request.js");
 
+/** @type {import('next').NextConfig} */
 const nextConfig = {
-  /* config options here */
-  cacheComponents: true,
   env: {
     BUILD_YEAR: String(new Date().getFullYear()),
   },
   images: {
     formats: ["image/avif", "image/webp"],
   },
-  partialPrefetching: true,
   turbopack: {
     rules: {
       "*.css": {
@@ -22,7 +20,6 @@ const nextConfig = {
     },
   },
 };
-
 
 export default withNextIntl(nextConfig);
 

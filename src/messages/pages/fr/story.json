@@ -1,0 +1,61 @@
+{
+    "Story": {
+      "meta": {
+        "title": "Notre histoire",
+        "description": "Emirates Elite est une maison de voyage privé et d’art de vivre ancrée aux Émirats, réunissant chauffeurs, aviation, protection et conciergerie sous un même toit."
+      },
+      "hero": {
+        "kicker": "Notre histoire",
+        "lines": ["Une maison de voyage privé,", "ancrée aux Émirats."],
+        "sub": "Emirates Elite est née d’une conviction simple : ceux qui font avancer la région méritent un partenaire de voyage aussi discret et compétent qu’eux."
+      },
+      "chapters": [
+        {
+          "kicker": "Nos débuts",
+          "title": "Quelques clients, et une promesse.",
+          "body": [
+            "Tout a commencé avec des chauffeurs et un petit cercle de clients à Dubaï qui avaient besoin de plus qu’une voiture : quelqu’un qui anticipe, garde un secret et soit présent à toute heure.",
+            "Cette promesse guide encore tout ce que nous faisons. Chaque service ajouté depuis a dû répondre à la même exigence."
+          ]
+        },
+        {
+          "kicker": "Ce que nous avons bâti",
+          "title": "Un seul toit, un seul appel.",
+          "body": [
+            "Aujourd’hui, aviation, yachts, protection et conciergerie côtoient nos chauffeurs, pour qu’un seul appel couvre tout le voyage.",
+            "Derrière chaque demande, un coordinateur qui voit l’ensemble, de la première voiture au dernier atterrissage, et un réseau de partenaires que nous avons nous-mêmes sélectionnés."
+          ]
+        },
+        {
+          "kicker": "Notre façon de travailler",
+          "title": "Anticiper, puis s’effacer.",
+          "body": [
+            "Notre équipe réunit des professionnels de l’hôtellerie, d’anciens membres du personnel aérien et des spécialistes de la protection. Beaucoup parlent trois langues.",
+            "Tous partagent le même instinct : anticiper ce dont vous aurez besoin, s’en occuper, puis s’effacer en toute discrétion."
+          ]
+        }
+      ],
+      "quote": {
+        "text": "Nous mesurons notre réussite au peu de temps que nos clients consacrent à penser à leur voyage.",
+        "by": "Emirates Elite"
+      },
+      "values": {
+        "kicker": "Nos valeurs",
+        "title": "Quatre principes, à chaque voyage.",
+        "items": [
+          { "title": "Discrétion", "text": "Ce que nous voyons et entendons reste entre nous." },
+          { "title": "Précision", "text": "Des horaires tenus à la minute, des plans vérifiés deux fois." },
+          { "title": "Hospitalité", "text": "La chaleur du Golfe dans chaque geste." },
+          { "title": "Disponibilité", "text": "Une équipe joignable à toute heure, pour tout changement." }
+        ]
+      },
+      "standards": {
+        "kicker": "L’exigence Elite",
+        "title": "Formés avant la première mission.",
+        "text": "Chaque chauffeur, coordinateur et officier de protection suit notre programme de formation interne avant de travailler avec nos clients.",
+        "items": ["Protocole et étiquette royale", "Conduite défensive et d’évasion", "Premiers secours et gestion des urgences", "Langues et aisance culturelle"]
+      },
+      "closing": "Arrivez serein, où que la journée vous mène.",
+      "draft": "Texte provisoire, à valider avec le client."
+    }
+  }
